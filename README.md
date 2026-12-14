@@ -6,10 +6,8 @@
 
 <table>
   <tr>
-    <td width="270" align="center" valign="top">
+    <td width="270" align="center" valign="middle">
       <img src="./assets/avatar.jpg" alt="Sajal Porey anime-style developer portrait" width="240" />
-      <br/><br/>
-      <img src="./assets/palette.svg" alt="Avatar color palette swatches: #131516, #283D53, #35485E, #7F5740, #AB7A58" width="240" />
     </td>
     <td valign="top">
 

@@ -1,4 +1,4 @@
-<p align="center"><code>Sajal this side aka sazzyrocks</code></p>
+<p align="center"><code>SAZZY</code></p>
 
 <div align="center">
   <img src="./assets/hero-banner.jpg" alt="Sajal Porey's late-night rainy pixel-art developer workspace with dual monitors, neural network plots, coffee, and a sleeping cat" width="100%" />

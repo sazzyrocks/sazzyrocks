@@ -1,193 +1,785 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sajal Porey | GitHub Profile Preview</title>
+  <title>Sajal Porey (sazzyrocks) | GitHub Profile Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #0d1117;
-      --card-bg: #161b22;
-      --border: #30363d;
-      --text: #c9d1d9;
-      --text-bright: #f0f6fc;
-      --text-muted: #8b949e;
-      --accent: #3b82f6;
-      --code-bg: #21262d;
+    :root,
+    [data-theme="dark"] {
+      --bg-canvas: #0B0E11;
+      --bg-card: #131516;
+      --bg-elevated: #181D24;
+      --bg-terminal: #0E1115;
+      --border: #262E3B;
+      --border-hover: #60A5FA;
+      --text-primary: #F8FAFC;
+      --text-body: #CBD5E1;
+      --text-muted: #94A3B8;
+      --terminal-text: #E2E8F0;
+      --accent: #60A5FA;
+      --slate-blue: #35485E;
+      --navy-slate: #283D53;
+      --warm-accent: #AB7A58;
+      --warm-umber: #7F5740;
+      --code-bg: #1E293B;
+      --code-border: rgba(96, 165, 250, 0.25);
+      --code-text: #93C5FD;
+      --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.42);
     }
+
+    [data-theme="light"] {
+      --bg-canvas: #F5F4F1;
+      --bg-card: #FFFFFF;
+      --bg-elevated: #F8FAFC;
+      --bg-terminal: #F1F5F9;
+      --border: #D9DFE6;
+      --border-hover: #283D53;
+      --text-primary: #131516;
+      --text-body: #334155;
+      --text-muted: #475569;
+      --terminal-text: #131516;
+      --accent: #283D53;
+      --slate-blue: #35485E;
+      --navy-slate: #283D53;
+      --warm-accent: #7F5740;
+      --warm-umber: #AB7A58;
+      --code-bg: #EEF2F6;
+      --code-border: #CBD5E1;
+      --code-text: #283D53;
+      --shadow-card: 0 2px 10px rgba(19, 21, 22, 0.06);
+    }
+
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
-      padding: 30px 16px;
-      background: #010409;
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      line-height: 1.6;
+      padding: 28px 16px 48px;
+      background: var(--bg-canvas);
+      color: var(--text-body);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      transition: background-color 200ms ease, color 200ms ease;
     }
+
+    .topbar {
+      max-width: 920px;
+      margin: 0 auto 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .topbar-meta {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+    }
+
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 8px 14px;
+      background: var(--bg-card);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: var(--shadow-card);
+      transition: border-color 200ms ease, background-color 200ms ease, color 200ms ease;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--warm-accent);
+    }
+
+    .theme-toggle svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      color: var(--warm-accent);
+    }
+
     .page {
-      max-width: 880px;
+      max-width: 920px;
       margin: 0 auto;
-      background: var(--bg);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 40px;
+      box-shadow: var(--shadow-card);
+      transition: background-color 200ms ease, border-color 200ms ease;
+    }
+
+    .greeting {
+      text-align: center;
+      margin: 0 0 18px;
+    }
+
+    .greeting code {
+      display: inline-block;
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+
+    .hero-frame {
+      margin: 0 0 22px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-terminal);
+    }
+
+    .hero-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 2px solid var(--warm-accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    h3 {
+      font-size: 18px;
+      line-height: 1.35;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      margin: 26px 0 12px;
+      font-weight: 700;
+    }
+
+    h4 {
+      font-size: 16px;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      margin: 0 0 8px;
+      font-weight: 700;
+    }
+
+    p {
+      margin: 0 0 14px;
+      font-size: 14.5px;
+    }
+
+    code {
+      display: inline-block;
+      background: var(--code-bg);
+      color: var(--code-text);
+      border: 1px solid var(--code-border);
+      padding: 2px 7px;
+      margin: 2px 2px 2px 0;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 500;
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    /* Bento Identity Card */
+    .bento-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      margin: 0 0 24px;
+      background: var(--bg-elevated);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 36px 44px;
+      overflow: hidden;
     }
-    .banner { margin: -36px -44px 24px; border-radius: 12px 12px 0 0; overflow: hidden; }
-    .banner img { display: block; width: 100%; }
-    nav { text-align: center; margin-bottom: 28px; font-size: 14px; }
-    nav a, a { color: var(--accent); text-decoration: none; font-weight: 500; }
-    nav a:hover, a:hover { text-decoration: underline; }
-    h3 { font-size: 18px; color: var(--text-bright); margin: 24px 0 10px; font-weight: 600; }
-    h4 { font-size: 16px; color: var(--text-bright); margin: 0 0 6px; }
-    p { margin: 0 0 14px; font-size: 14.5px; }
-    hr { border: 0; border-top: 1px solid var(--border); margin: 24px 0; }
-    ul { padding-left: 20px; margin: 8px 0; }
-    li { margin: 6px 0; font-size: 14.5px; }
-    table { width: 100%; border-collapse: separate; border-spacing: 12px; margin: 10px -12px; }
-    td {
-      background: var(--card-bg);
+
+    .bento-avatar-cell {
+      width: 272px;
+      padding: 20px 18px;
+      text-align: center;
+      vertical-align: top;
+      border-right: 1px solid var(--border);
+    }
+
+    .avatar-img {
+      display: block;
+      width: 236px;
+      height: auto;
+      margin: 0 auto 14px;
+      border-radius: 12px;
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 16px 18px;
+    }
+
+    .palette-img {
+      display: block;
+      width: 236px;
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .bento-terminal-cell {
+      padding: 20px;
       vertical-align: top;
     }
-    code {
-      background: var(--code-bg);
-      color: #93c5fd;
-      border: 1px solid rgba(59, 130, 246, 0.2);
-      padding: 3px 7px;
-      border-radius: 4px;
-      font-size: 12px;
-      font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-    }
-    details {
-      background: var(--card-bg);
+
+    .terminal-pre {
+      margin: 0;
+      padding: 18px 20px;
+      background: var(--bg-terminal);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px 16px;
-      margin-top: 12px;
-      font-size: 14px;
-      cursor: pointer;
+      border-radius: 10px;
+      overflow-x: auto;
     }
-    details summary { color: var(--text-bright); outline: none; }
-    .snake-box { text-align: center; margin: 20px 0; }
-    .snake-box img { max-width: 100%; border-radius: 6px; }
-    footer { text-align: center; margin-top: 28px; font-size: 13px; color: var(--text-muted); }
+
+    .terminal-pre code {
+      display: block;
+      background: transparent;
+      border: 0;
+      padding: 0;
+      margin: 0;
+      color: var(--terminal-text);
+      font-size: 13px;
+      line-height: 1.72;
+      white-space: pre;
+    }
+
+    /* Profile Spec Table */
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 26px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--bg-elevated);
+    }
+
+    .spec-table th,
+    .spec-table td {
+      padding: 11px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: middle;
+    }
+
+    .spec-table thead th {
+      background: var(--bg-terminal);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .spec-table tbody tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .spec-prop {
+      width: 170px;
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 13.5px;
+      white-space: nowrap;
+    }
+
+    .badge-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .badge-group img {
+      display: block;
+      height: 20px;
+      width: auto;
+    }
+
+    .badge-group a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 24px;
+      transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .badge-group a:hover {
+      transform: translateY(-1px);
+    }
+
+    .focus-text {
+      font-size: 13.5px;
+      color: var(--text-body);
+      font-weight: 500;
+    }
+
+    /* 2-Column Project Cards */
+    .project-grid {
+      width: calc(100% + 24px);
+      border-collapse: separate;
+      border-spacing: 12px;
+      margin: 6px -12px 12px;
+    }
+
+    .project-grid td {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      vertical-align: top;
+      transition: border-color 200ms ease, transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .project-grid td:hover {
+      border-color: var(--warm-accent);
+      transform: translateY(-2px);
+    }
+
+    .project-grid td p:last-child {
+      margin-bottom: 0;
+    }
+
+    details {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    details summary {
+      color: var(--text-primary);
+      cursor: pointer;
+      list-style-position: inside;
+      min-height: 28px;
+    }
+
+    details .project-grid td {
+      background: var(--bg-card);
+    }
+
+    .pacman-box {
+      text-align: center;
+      margin: 12px 0 22px;
+      padding: 12px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .pacman-box img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
     @media (max-width: 680px) {
-      body { padding: 0; }
-      .page { border: 0; border-radius: 0; padding: 20px; }
-      .banner { margin: -20px -20px 20px; border-radius: 0; }
-      table, tr, td { display: block; width: 100%; margin: 8px 0; }
+      body {
+        padding: 12px 10px 28px;
+        font-size: 16px;
+      }
+      .topbar {
+        margin-bottom: 10px;
+      }
+      .page {
+        border-radius: 12px;
+        padding: 18px 16px;
+      }
+      p {
+        font-size: 15px;
+      }
+      .bento-table,
+      .bento-table tbody,
+      .bento-table tr,
+      .bento-avatar-cell,
+      .bento-terminal-cell {
+        display: block;
+        width: 100%;
+      }
+      .bento-avatar-cell {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+        padding: 18px 14px;
+      }
+      .bento-terminal-cell {
+        padding: 14px;
+      }
+      .terminal-pre {
+        padding: 14px;
+      }
+      .terminal-pre code {
+        font-size: 12px;
+      }
+      .spec-table thead {
+        display: none;
+      }
+      .spec-table,
+      .spec-table tbody,
+      .spec-table tr,
+      .spec-table td {
+        display: block;
+        width: 100%;
+      }
+      .spec-table tr {
+        border-bottom: 1px solid var(--border);
+        padding: 10px 14px;
+      }
+      .spec-table tr:last-child {
+        border-bottom: 0;
+      }
+      .spec-table td {
+        border-bottom: 0;
+        padding: 4px 0;
+      }
+      .spec-prop {
+        width: 100%;
+      }
+      .project-grid {
+        width: 100%;
+        margin: 8px 0;
+        border-spacing: 0;
+      }
+      .project-grid,
+      .project-grid tbody,
+      .project-grid tr,
+      .project-grid td {
+        display: block;
+        width: 100%;
+      }
+      .project-grid td {
+        margin: 0 0 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+        transform: none !important;
+      }
     }
   </style>
 </head>
 <body>
+  <div class="topbar">
+    <span class="topbar-meta">sazzyrocks / README.md</span>
+    <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to light theme" aria-pressed="false">
+      <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+      </svg>
+      <span id="themeLabel">Light Mode</span>
+    </button>
+  </div>
+
   <main class="page">
-    <div class="banner">
-      <img src="./assets/banner.svg" alt="Sajal Porey - Full-Stack & Machine Learning Developer">
+    <p class="greeting"><code>Sajal this side aka sazzyrocks</code></p>
+
+    <div class="hero-frame">
+      <img src="./assets/hero-banner.jpg" alt="Sajal Porey's late-night rainy pixel-art developer workspace with dual monitors, neural network plots, coffee, and a sleeping cat" width="100%" />
     </div>
 
-    <nav>
-      <a href="https://portpolio-five-kappa.vercel.app/" target="_blank"><b>Portfolio</b></a>
-      &nbsp;•&nbsp;
-      <a href="https://www.linkedin.com/in/sajal-p-786263325/" target="_blank"><b>LinkedIn</b></a>
-      &nbsp;•&nbsp;
-      <a href="mailto:sajal.porey20@gmail.com"><b>Email</b></a>
-    </nav>
+    <table class="bento-table">
+      <tr>
+        <td class="bento-avatar-cell">
+          <img class="avatar-img" src="./assets/avatar.jpg" alt="Sajal Porey anime-style developer portrait" width="240" />
+          <img class="palette-img" src="./assets/palette.svg" alt="Avatar color palette swatches: #131516, #283D53, #35485E, #7F5740, #AB7A58" width="240" />
+        </td>
+        <td class="bento-terminal-cell">
+          <pre class="terminal-pre"><code>sazzyrocks@github
+──────────────────────────────────────────
+Name      :: Sajal Porey
+Role      :: Computer Science Engineer
+Location  :: Kolkata, India
+Repos     :: 26 Public · 11 Stars · 3 Forks
+Activity  :: 936 Contribs · 720 Commits (12m)
+Streak    :: 7d Current · 38d Longest
+Domains   :: Applied ML · Local AI · Systems
+Languages :: Python · TS/JS · C/C++17 · Java
+Status    :: Shipping tools for real bottlenecks</code></pre>
+        </td>
+      </tr>
+    </table>
 
-    <h3>✦ Engineering resilient full-stack platforms and applied machine learning tools.</h3>
-    <p>I am a Computer Science engineer based in India, building at the intersection of applied machine learning, autonomous agents, and scalable backend systems. I focus on shipping tools that solve genuine operational challenges with clean architecture and algorithmic efficiency.</p>
+    <h3>Profile:</h3>
+    <table class="spec-table">
+      <thead>
+        <tr>
+          <th scope="col">Property</th>
+          <th scope="col"><code>sazzyrocks</code></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="spec-prop">Languages</td>
+          <td>
+            <div class="badge-group">
+              <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white" alt="Python" />
+              <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+              <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+              <img src="https://img.shields.io/badge/C-1E293B?style=flat-square&logo=c&logoColor=white" alt="C" />
+              <img src="https://img.shields.io/badge/C++-1E293B?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+              <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="spec-prop">ML &amp; AI</td>
+          <td>
+            <div class="badge-group">
+              <img src="https://img.shields.io/badge/PyTorch-283D53?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+              <img src="https://img.shields.io/badge/TensorFlow-283D53?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+              <img src="https://img.shields.io/badge/OpenCV-283D53?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+              <img src="https://img.shields.io/badge/scikit--learn-283D53?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+              <img src="https://img.shields.io/badge/Ollama-283D53?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="spec-prop">Web &amp; Frameworks</td>
+          <td>
+            <div class="badge-group">
+              <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=white" alt="React" />
+              <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+              <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" />
+              <img src="https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+              <img src="https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="spec-prop">Databases</td>
+          <td>
+            <div class="badge-group">
+              <img src="https://img.shields.io/badge/PostgreSQL-283D53?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+              <img src="https://img.shields.io/badge/MySQL-283D53?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+              <img src="https://img.shields.io/badge/MongoDB-283D53?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+              <img src="https://img.shields.io/badge/Redis-283D53?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="spec-prop">Infra &amp; Tools</td>
+          <td>
+            <div class="badge-group">
+              <img src="https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+              <img src="https://img.shields.io/badge/Linux-1E293B?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+              <img src="https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=white" alt="Git" />
+              <img src="https://img.shields.io/badge/GitHub_Actions-1E293B?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="spec-prop">Core Focus</td>
+          <td class="focus-text">Applied Machine Learning · Quantitative Analytics · Local-First AI Agents · Systems &amp; Full-Stack</td>
+        </tr>
+        <tr>
+          <td class="spec-prop">Reach Me</td>
+          <td>
+            <div class="badge-group">
+              <a href="https://portpolio-five-kappa.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-35485E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+              <a href="https://www.linkedin.com/in/sajal-p-786263325/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-35485E?style=flat-square" alt="LinkedIn" /></a>
+              <a href="mailto:sajal.porey20@gmail.com"><img src="https://img.shields.io/badge/Email-35485E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
 
-    <hr>
-
-    <h3>✦ What I'm Building</h3>
-    <ul>
-      <li>🧠 <b>Applied ML &amp; NLP Diagnostics:</b> Deep learning models for medical imaging classification and natural language skill extraction.</li>
-      <li>🤖 <b>Autonomous Agent Frameworks:</b> Multi-turn task execution agents leveraging context memory and automated tool integration.</li>
-      <li>⚡ <b>Production Full-Stack Systems:</b> Enterprise web platforms with role-based access control (RBAC), relational/document modeling, and secure APIs.</li>
-    </ul>
-
-    <hr>
-
-    <h3>✦ Featured Engineering Projects</h3>
-    <table>
+    <h3>Featured Engineering Projects</h3>
+    <table class="project-grid">
       <tr>
         <td width="50%">
-          <h4>🩻 ai_TB</h4>
-          <p>Deep learning screening model analyzing chest radiography to assist in rapid pulmonary tuberculosis detection and clinical triage.</p>
-          <p><code>Python</code> <code>Deep Learning</code> <code>Medical CV</code></p>
-          <p><a href="https://github.com/sazzyrocks/ai_TB" target="_blank"><b>View Repository ↗</b></a></p>
+          <h4>RedFox</h4>
+          <p>Quantitative market analysis, portfolio tracking, risk analytics, and ML prediction platform backed by real-time caching and relational storage.</p>
+          <p><code>React</code> <code>FastAPI</code> <code>PyTorch</code> <code>XGBoost</code></p>
+          <p><a href="https://github.com/sazzyrocks/RedFox" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
         </td>
         <td width="50%">
-          <h4>🩺 Repo-Doctor</h4>
-          <p>Automated codebase hygiene CLI that audits repository health, identifies security vulnerabilities, and generates remediation pull requests.</p>
-          <p><code>TypeScript</code> <code>Node.js</code> <code>GitHub API</code></p>
-          <p><a href="https://github.com/sazzyrocks/repo-doctor" target="_blank"><b>View Repository ↗</b></a></p>
+          <h4>ai_TB</h4>
+          <p>Hybrid DenseNet121 + ConvNeXt V2 chest X-ray screening model built for rapid pulmonary tuberculosis detection and clinical triage.</p>
+          <p><code>Python</code> <code>PyTorch</code> <code>Medical CV</code></p>
+          <p><a href="https://github.com/sazzyrocks/ai_TB" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
         </td>
       </tr>
       <tr>
         <td width="50%">
-          <h4>🤖 Autonomous AI Agent</h4>
-          <p>Autonomous agent architecture capable of multi-step task decomposition, environment tool interaction, and goal-directed reasoning.</p>
-          <p><code>Python</code> <code>AI Agents</code> <code>FastAPI</code></p>
-          <p><a href="https://github.com/sazzyrocks/autonomous-ai-agent" target="_blank"><b>View Repository ↗</b></a></p>
+          <h4>Repo-Doctor</h4>
+          <p>Zero-backend Chrome Extension adding a GitHub repository health sidebar with OSV.dev vulnerability scanning and one-click CI/CD workflow generation.</p>
+          <p><code>TypeScript</code> <code>Chrome Extension</code> <code>OSV.dev</code></p>
+          <p><a href="https://github.com/sazzyrocks/repo-doctor" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
         </td>
         <td width="50%">
-          <h4>⚖️ Legal Case Management</h4>
-          <p>Full-stack judicial workflow management platform featuring role-based access control (RBAC), client records, and immutable hearing audits.</p>
+          <h4>Legal Case Management</h4>
+          <p>MERN stack judicial workflow platform featuring JWT authentication, role-based access control (RBAC), client records, and hearing audit trails.</p>
           <p><code>React</code> <code>Node.js</code> <code>MongoDB</code></p>
-          <p><a href="https://github.com/sazzyrocks/legal_case_management" target="_blank"><b>View Repository ↗</b></a></p>
+          <p><a href="https://github.com/sazzyrocks/legal_case_management" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
         </td>
       </tr>
     </table>
 
     <details>
-      <summary><b>View More Genuine Projects (Enterprise Management &amp; NLP Resume Parser)</b></summary>
+      <summary><b>More Engineering Projects</b></summary>
       <br>
-      <table>
+      <table class="project-grid">
         <tr>
           <td width="50%">
-            <h4>🏢 Enterprise Project Management System</h4>
-            <p>Full-scale operations platform with HR approval workflows, attendance and leave logging, and relational payroll management.</p>
-            <p><code>React</code> <code>Node.js</code> <code>MySQL</code></p>
-            <p><a href="https://github.com/sazzyrocks/project_management_system" target="_blank"><b>View Repository ↗</b></a></p>
+            <h4>TrackBuddy</h4>
+            <p>Group expense and bill-splitting platform powered by a C++17 REST backend, MySQL 8.0, and a React + Tailwind CSS interface.</p>
+            <p><code>C++17</code> <code>React</code> <code>MySQL</code> <code>Tailwind CSS</code></p>
+            <p><a href="https://github.com/sazzyrocks/TrackBuddy" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
           </td>
           <td width="50%">
-            <h4>📄 NLP Resume Skill Analyzer</h4>
-            <p>Resume intelligence pipeline extracting candidate competencies, matching job descriptions, and identifying domain skill gaps.</p>
-            <p><code>Python</code> <code>NLP</code> <code>Semantic Similarity</code></p>
-            <p><a href="https://github.com/sazzyrocks/NLP_PYTHON" target="_blank"><b>View Repository ↗</b></a></p>
+            <h4>RepoSync</h4>
+            <p>OS-level C11 multithreaded Linux directory sync engine with a Git-like CLI, web dashboard, and TCP daemon.</p>
+            <p><code>C11</code> <code>Linux</code> <code>TCP Daemon</code></p>
+            <p><a href="https://github.com/sazzyrocks/RepoSync" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
+          </td>
+        </tr>
+        <tr>
+          <td width="50%">
+            <h4>Sazon (Autonomous AI Agent)</h4>
+            <p>Local-first autonomous AI desktop assistant running offline via Ollama with Framer Motion UI and live SSE telemetry.</p>
+            <p><code>Python</code> <code>Ollama</code> <code>SSE</code></p>
+            <p><a href="https://github.com/sazzyrocks/autonomous-ai-agent" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
+          </td>
+          <td width="50%">
+            <h4>Semantic Resume Ranker</h4>
+            <p>NLP resume analysis and job-matching pipeline using dense sentence embeddings, skill taxonomy extraction, and TF-IDF similarity.</p>
+            <p><code>Python</code> <code>NLP</code> <code>Embeddings</code></p>
+            <p><a href="https://github.com/sazzyrocks/NLP_PYTHON" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
+          </td>
+        </tr>
+        <tr>
+          <td width="50%">
+            <h4>CineMatch AI</h4>
+            <p>Hybrid movie recommendation engine pairing machine learning ranking models with a FastAPI backend and React TypeScript frontend.</p>
+            <p><code>Python</code> <code>FastAPI</code> <code>React</code></p>
+            <p><a href="https://github.com/sazzyrocks/ml_recommendation_system" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
+          </td>
+          <td width="50%">
+            <h4>Enterprise Project Management</h4>
+            <p>Full-scale operations platform with HR approval workflows, RBAC, attendance and leave logging, and relational payroll management.</p>
+            <p><code>React</code> <code>Node.js</code> <code>MySQL</code></p>
+            <p><a href="https://github.com/sazzyrocks/project_management_system" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
+          </td>
+        </tr>
+        <tr>
+          <td width="50%">
+            <h4>Debater</h4>
+            <p>AI debate training platform featuring session persistence, structured API endpoints, and automated LLM argument evaluation.</p>
+            <p><code>Python</code> <code>LLM</code> <code>APIs</code></p>
+            <p><a href="https://github.com/sazzyrocks/debater" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a></p>
+          </td>
+          <td width="50%">
+            <h4>Resu_Maker</h4>
+            <p>AI resume builder, project verification, interview preparation, and portfolio generator with a live web deployment.</p>
+            <p><code>TypeScript</code> <code>AI</code> <code>Web App</code></p>
+            <p>
+              <a href="https://github.com/sazzyrocks/Resu_Maker" target="_blank" rel="noopener noreferrer"><b>View Repository ↗</b></a>
+              &nbsp;•&nbsp;
+              <a href="https://resumaker-ten.vercel.app" target="_blank" rel="noopener noreferrer"><b>Live App ↗</b></a>
+            </p>
           </td>
         </tr>
       </table>
     </details>
 
-    <hr>
-
-    <h3>✦ Technical Competency Matrix</h3>
-    <ul>
-      <li><b>Machine Learning &amp; AI:</b> Python, PyTorch, TensorFlow, OpenCV, NLP, Deep Learning, Agentic Workflows</li>
-      <li><b>Web &amp; Full-Stack:</b> TypeScript, JavaScript, React.js, Node.js, Express, FastAPI, REST APIs, HTML5/CSS3</li>
-      <li><b>Data &amp; Core Systems:</b> C++, Java, 8086 Assembly, MongoDB, MySQL, Linux CLI, Docker, Git &amp; GitHub Actions</li>
-    </ul>
-
-    <hr>
-
-    <h3>✦ Contribution Activity</h3>
-    <div class="snake-box">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph.svg">
-        <img alt="Sajal Porey's Animated Pac-Man GitHub Contribution Activity Graph" src="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg" width="100%">
+    <h3>Contribution Activity</h3>
+    <div class="pacman-box">
+      <picture data-theme-picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph.svg" />
+        <img alt="Sajal Porey's Animated Pac-Man GitHub Contribution Activity Graph" src="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg" width="100%" />
       </picture>
     </div>
-
-    <hr>
 
     <footer>
       <sub>Open to Machine Learning, Full-Stack Engineering, and Systems Roles.</sub><br>
       <sub><a href="mailto:sajal.porey20@gmail.com">sajal.porey20@gmail.com</a> &nbsp;•&nbsp; Kolkata, India</sub>
     </footer>
   </main>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const toggleBtn = document.getElementById("themeToggle");
+      const themeLabel = document.getElementById("themeLabel");
+      const themeIcon = document.getElementById("themeIcon");
+      const pictures = Array.from(document.querySelectorAll("picture[data-theme-picture]")).map((pic) => {
+        const darkSource = pic.querySelector('source[media*="dark"]');
+        const lightSource = pic.querySelector('source[media*="light"]');
+        const img = pic.querySelector("img");
+        return {
+          darkSource,
+          lightSource,
+          img,
+          darkSrc: darkSource ? darkSource.getAttribute("srcset") : img.getAttribute("src"),
+          lightSrc: lightSource ? lightSource.getAttribute("srcset") : img.getAttribute("src"),
+        };
+      });
+
+      const sunIcon = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>';
+      const moonIcon = '<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>';
+
+      function applyTheme(theme) {
+        const isDark = theme === "dark";
+        root.dataset.theme = theme;
+        themeLabel.textContent = isDark ? "Light Mode" : "Dark Mode";
+        toggleBtn.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
+        toggleBtn.setAttribute("aria-pressed", String(!isDark));
+        themeIcon.innerHTML = isDark ? sunIcon : moonIcon;
+
+        pictures.forEach((entry) => {
+          const activeSrc = isDark ? entry.darkSrc : entry.lightSrc;
+          if (entry.darkSource) entry.darkSource.setAttribute("srcset", activeSrc);
+          if (entry.lightSource) entry.lightSource.setAttribute("srcset", activeSrc);
+          if (entry.img) entry.img.setAttribute("src", activeSrc);
+        });
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        applyTheme(root.dataset.theme === "dark" ? "light" : "dark");
+      });
+
+      applyTheme("dark");
+    })();
+  </script>
 </body>
 </html>

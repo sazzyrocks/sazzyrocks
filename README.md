@@ -160,9 +160,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph.svg" />
-    <img alt="Sajal Porey's Animated Pac-Man GitHub Contribution Activity Graph" src="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph.svg?v=2" />
+    <img alt="Sajal Porey's Animated Pac-Man GitHub Contribution Activity Graph" src="https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg?v=2" width="100%" />
   </picture>
 </div>
 

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 56" width="100%" height="56" fill="none" role="img" aria-label="SAZZY — ML Engineer, Applied AI, Deep Learning, and Systems">
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace;
+    }
+
+    @keyframes fadeCycle1 {
+      0%, 28% { opacity: 1; transform: translateY(0px); }
+      33%, 95% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes fadeCycle2 {
+      0%, 30% { opacity: 0; transform: translateY(6px); }
+      35%, 61% { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes fadeCycle3 {
+      0%, 63% { opacity: 0; transform: translateY(6px); }
+      68%, 94% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+
+    .phrase-1 { animation: fadeCycle1 10.5s cubic-bezier(0.23, 1, 0.32, 1) infinite; }
+    .phrase-2 { animation: fadeCycle2 10.5s cubic-bezier(0.23, 1, 0.32, 1) infinite; opacity: 0; }
+    .phrase-3 { animation: fadeCycle3 10.5s cubic-bezier(0.23, 1, 0.32, 1) infinite; opacity: 0; }
+    .dot { animation: pulseDot 2.2s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .phrase-1 { animation: none !important; opacity: 1 !important; transform: none !important; }
+      .phrase-2, .phrase-3 { animation: none !important; opacity: 0 !important; }
+      .dot { animation: none !important; opacity: 1 !important; }
+    }
+  </style>
+
+  <g class="phrase-1">
+    <text class="mono" x="380" y="34" font-size="16" font-weight="700" fill="#0F172A" text-anchor="middle" letter-spacing="2.2">
+      <tspan fill="#2563EB" class="dot">●</tspan>&#160;&#160;SAZZY&#160;&#160;<tspan fill="#94A3B8">/</tspan>&#160;&#160;<tspan fill="#2563EB">ML ENGINEER</tspan>
+    </text>
+  </g>
+
+  <g class="phrase-2">
+    <text class="mono" x="380" y="34" font-size="15" font-weight="600" fill="#334155" text-anchor="middle" letter-spacing="1.8">
+      <tspan fill="#2563EB">❯</tspan>&#160;&#160;DEEP LEARNING&#160;&#160;<tspan fill="#2563EB">·</tspan>&#160;&#160;AI AGENTS&#160;&#160;<tspan fill="#2563EB">·</tspan>&#160;&#160;PYTORCH
+    </text>
+  </g>
+
+  <g class="phrase-3">
+    <text class="mono" x="380" y="34" font-size="15" font-weight="600" fill="#334155" text-anchor="middle" letter-spacing="1.8">
+      <tspan fill="#2563EB">✦</tspan>&#160;&#160;FULL-STACK SYSTEMS&#160;&#160;<tspan fill="#2563EB">·</tspan>&#160;&#160;C / C++17&#160;&#160;<tspan fill="#2563EB">·</tspan>&#160;&#160;FASTAPI
+    </text>
+  </g>
+</svg>

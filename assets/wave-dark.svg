@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="100%" height="24" fill="none" role="presentation">
+  <defs>
+    <linearGradient id="wd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0" />
+      <stop offset="25%" stop-color="#3B82F6" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#60A5FA" stop-opacity="0.85" />
+      <stop offset="75%" stop-color="#3B82F6" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="wc">
+      <rect width="900" height="24" />
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes flow {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-180px); }
+    }
+    .flow { animation: flow 4s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none !important; } }
+  </style>
+  <g clip-path="url(#wc)">
+    <g class="flow">
+      <path d="M 0 12 Q 22.5 4, 45 12 T 90 12 T 135 12 T 180 12 T 225 12 T 270 12 T 315 12 T 360 12 T 405 12 T 450 12 T 495 12 T 540 12 T 585 12 T 630 12 T 675 12 T 720 12 T 765 12 T 810 12 T 855 12 T 900 12 T 945 12 T 990 12 T 1035 12 T 1080 12"
+            stroke="url(#wd)" stroke-width="1.2" />
+    </g>
+  </g>
+</svg>

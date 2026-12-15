@@ -1,45 +1,36 @@
-<p align="center"><code>SAZZY</code></p>
-
 <div align="center">
-  <img src="./assets/hero-banner.jpg" alt="Sajal Porey's late-night rainy pixel-art developer workspace with dual monitors, neural network plots, coffee, and a sleeping cat" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/title-light.svg" />
+    <img src="./assets/title-dark.svg" alt="SAZZY — ML Engineer, Deep Learning, AI Agents, and Full-Stack Systems" width="760" />
+  </picture>
 </div>
 
-<table>
-  <tr>
-    <td width="270" align="center" valign="middle">
-      <img src="./assets/avatar.jpg" alt="Sajal Porey anime-style developer portrait" width="240" />
-    </td>
-    <td valign="top">
-
-```text
-sazzyrocks@github
-──────────────────────────────────────────
-Name      :: Sajal Porey
-Role      :: Computer Science Engineer
-Location  :: Kolkata, India
-Repos     :: 26 Public · 11 Stars · 3 Forks
-Activity  :: 936 Contribs · 720 Commits (12m)
-Streak    :: 7d Current · 38d Longest
-Domains   :: Applied ML · Local AI · Systems
-Languages :: Python · TS/JS · C/C++17 · Java
-Status    :: Shipping tools for real bottlenecks
-```
-
-  </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/avatar.png" alt="Sajal Porey" width="215" />
+</p>
 
 ### Profile:
 
 | Property | `sazzyrocks` |
 | :--- | :--- |
-| **Languages** | <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/C-1E293B?style=flat-square&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/C++-1E293B?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Java-1E293B?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> |
-| **ML &amp; AI** | <img src="https://img.shields.io/badge/PyTorch-283D53?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/TensorFlow-283D53?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" /> <img src="https://img.shields.io/badge/OpenCV-283D53?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/scikit--learn-283D53?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Ollama-283D53?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> |
-| **Web &amp; Frameworks** | <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> |
-| **Databases** | <img src="https://img.shields.io/badge/PostgreSQL-283D53?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-283D53?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-283D53?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Redis-283D53?style=flat-square&logo=redis&logoColor=white" alt="Redis" /> |
-| **Infra &amp; Tools** | <img src="https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Linux-1E293B?style=flat-square&logo=linux&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub_Actions-1E293B?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> |
+| **Role** | Sajal Porey · Computer Science Engineer · Kolkata, India |
+| **GitHub Stats** | `26 Repos` · `11 Stars` · `936 Contribs` · `720 Commits (12m)` · `7d / 38d Streak` |
+| **Languages** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" /> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> |
+| **ML &amp; AI** | <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" /> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> |
+| **Web &amp; Frameworks** | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> |
+| **Databases** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /> |
+| **Infra &amp; Tools** | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> |
 | **Core Focus** | Applied Machine Learning · Quantitative Analytics · Local-First AI Agents · Systems &amp; Full-Stack |
-| **Reach Me** | <a href="https://portpolio-five-kappa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-35485E?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/sajal-p-786263325/"><img src="https://img.shields.io/badge/LinkedIn-35485E?style=flat-square" alt="LinkedIn" /></a> <a href="mailto:sajal.porey20@gmail.com"><img src="https://img.shields.io/badge/Email-35485E?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> |
+| **Reach Me** | <a href="https://portpolio-five-kappa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/sajal-p-786263325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a> <a href="mailto:sajal.porey20@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a> |
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg" />
+    <img src="./assets/wave-dark.svg" alt="" width="100%" />
+  </picture>
+</div>
 
 ### Featured Engineering Projects
 
@@ -156,6 +147,14 @@ Status    :: Shipping tools for real bottlenecks
     </tr>
   </table>
 </details>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg" />
+    <img src="./assets/wave-dark.svg" alt="" width="100%" />
+  </picture>
+</div>
 
 ### Contribution Activity
 

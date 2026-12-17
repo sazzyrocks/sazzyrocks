@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 56" width="100%" height="56" fill="none" role="img" aria-label="SAZZY — ML Engineer, Applied AI, Deep Learning, and Systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 56" width="100%" height="56" fill="none" role="img" aria-label="SAZZY — ML and Systems Engineer">
   <style>
     .mono {
       font-family: 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace;
-    }
-    .sans {
-      font-family: -apple-system, BlinkMacSystemFont, 'Bricolage Grotesque', 'Segoe UI', sans-serif;
     }
 
     @keyframes fadeCycle1 {
@@ -22,41 +19,32 @@
       68%, 94% { opacity: 1; transform: translateY(0px); }
       100% { opacity: 0; transform: translateY(-6px); }
     }
-    @keyframes pulseDot {
-      0%, 100% { opacity: 0.45; }
-      50% { opacity: 1; }
-    }
 
     .phrase-1 { animation: fadeCycle1 10.5s cubic-bezier(0.23, 1, 0.32, 1) infinite; }
     .phrase-2 { animation: fadeCycle2 10.5s cubic-bezier(0.23, 1, 0.32, 1) infinite; opacity: 0; }
     .phrase-3 { animation: fadeCycle3 10.5s cubic-bezier(0.23, 1, 0.32, 1) infinite; opacity: 0; }
-    .dot { animation: pulseDot 2.2s ease-in-out infinite; }
 
     @media (prefers-reduced-motion: reduce) {
       .phrase-1 { animation: none !important; opacity: 1 !important; transform: none !important; }
       .phrase-2, .phrase-3 { animation: none !important; opacity: 0 !important; }
-      .dot { animation: none !important; opacity: 1 !important; }
     }
   </style>
 
-  <!-- Phrase 1: Primary Identity -->
   <g class="phrase-1">
     <text class="mono" x="380" y="34" font-size="16" font-weight="700" fill="#F8FAFC" text-anchor="middle" letter-spacing="2.2">
-      <tspan fill="#60A5FA" class="dot">●</tspan>&#160;&#160;SAZZY&#160;&#160;<tspan fill="#475569">/</tspan>&#160;&#160;<tspan fill="#93C5FD">ML ENGINEER</tspan>
+      <tspan fill="#F97316">//</tspan>&#160;&#160;SAZZY&#160;&#160;<tspan fill="#475569">|</tspan>&#160;&#160;<tspan fill="#FDBA74">ML &amp; SYSTEMS ENGINEER</tspan>
     </text>
   </g>
 
-  <!-- Phrase 2: Core ML & AI Stack -->
   <g class="phrase-2">
     <text class="mono" x="380" y="34" font-size="15" font-weight="600" fill="#CBD5E1" text-anchor="middle" letter-spacing="1.8">
-      <tspan fill="#3B82F6">❯</tspan>&#160;&#160;DEEP LEARNING&#160;&#160;<tspan fill="#3B82F6">·</tspan>&#160;&#160;AI AGENTS&#160;&#160;<tspan fill="#3B82F6">·</tspan>&#160;&#160;PYTORCH
+      <tspan fill="#F97316">&gt;</tspan>&#160;&#160;DEEP LEARNING&#160;&#160;<tspan fill="#F97316">/</tspan>&#160;&#160;QUANT ML&#160;&#160;<tspan fill="#F97316">/</tspan>&#160;&#160;LOCAL AI
     </text>
   </g>
 
-  <!-- Phrase 3: Full-Stack & Systems -->
   <g class="phrase-3">
     <text class="mono" x="380" y="34" font-size="15" font-weight="600" fill="#CBD5E1" text-anchor="middle" letter-spacing="1.8">
-      <tspan fill="#60A5FA">✦</tspan>&#160;&#160;FULL-STACK SYSTEMS&#160;&#160;<tspan fill="#3B82F6">·</tspan>&#160;&#160;C / C++17&#160;&#160;<tspan fill="#3B82F6">·</tspan>&#160;&#160;FASTAPI
+      <tspan fill="#FB923C">//</tspan>&#160;&#160;C11 &amp; C++17 DAEMONS&#160;&#160;<tspan fill="#F97316">/</tspan>&#160;&#160;FASTAPI &amp; REACT
     </text>
   </g>
 </svg>

@@ -3,45 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="GitHub profile showcase for Sajal Porey (sazzyrocks): applied machine learning, local AI systems, and full-stack engineering.">
-  <title>Sajal Porey (@sazzyrocks) | ML &amp; Systems Engineer</title>
+  <meta name="description" content="GitHub profile showcase for Sajal Porey (sazzyrocks): hybrid RAG systems, applied machine learning, local AI, and low-level systems engineering.">
+  <title>Sajal Porey (@sazzyrocks) | ML, RAG &amp; Systems Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    /* Hallmark · v2.0.0 · theme: ember-editorial (by request) · surface: absolute · posture: restrained · hero: asymmetric-split · nav: inline-toggle · footer: mast */
-    /* critique: harmonized ember-orange & charcoal palette with circular avatar ring; 4px spacing scale; zero neon glows or literal colors outside :root */
+    /* Hallmark · v2.0.0 · theme: steel-cobalt-editorial (by request) · surface: absolute · posture: restrained · hero: asymmetric-split · nav: inline-toggle · footer: mast */
+    /* critique: calm steel-cobalt and slate palette harmonized across avatar ring, title/wave SVGs, and badges; 4px spacing scale; zero orange/neon or literal colors outside theme blocks */
     :root, [data-theme="dark"] {
       --font-display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-      --bg-outer: #090C11;
-      --bg-canvas: #0E131B;
-      --bg-surface: #131A24;
-      --bg-pill: #18212F;
-      --border: #232D3D;
-      --text-primary: #F6F4F0;
-      --text-body: #CBD5E1;
-      --text-muted: #94A3B8;
-      --accent: #F97316;
-      --accent-text: #FB923C;
-      --accent-tint: rgba(249, 115, 22, 0.14);
-      --accent-border: rgba(249, 115, 22, 0.35);
-      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --bg-outer: #090D14;
+      --bg-canvas: #0E131D;
+      --bg-surface: #141B29;
+      --bg-pill: #1A2334;
+      --border: #243044;
+      --text-primary: #EDF1F7;
+      --text-body: #C5CFDE;
+      --text-muted: #8896AC;
+      --accent: #5B82B2;
+      --accent-text: #7BA3D1;
+      --accent-tint: rgba(91, 130, 178, 0.14);
+      --accent-border: rgba(123, 163, 209, 0.32);
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
     }
 
     [data-theme="light"] {
-      --bg-outer: #F2EFE9;
-      --bg-canvas: #FDFCFB;
-      --bg-surface: #F8F6F2;
-      --bg-pill: #EFECE6;
-      --border: #E2DDD4;
-      --text-primary: #14171C;
-      --text-body: #333942;
-      --text-muted: #4D5562;
-      --accent: #C2410C;
-      --accent-text: #C2410C;
-      --accent-tint: rgba(194, 65, 12, 0.1);
-      --accent-border: rgba(194, 65, 12, 0.3);
+      --bg-outer: #ECEFF4;
+      --bg-canvas: #FAFBFD;
+      --bg-surface: #F2F5F9;
+      --bg-pill: #E7ECF3;
+      --border: #D3DCE8;
+      --text-primary: #121824;
+      --text-body: #2E3848;
+      --text-muted: #515F75;
+      --accent: #2F5580;
+      --accent-text: #284A70;
+      --accent-tint: rgba(47, 85, 128, 0.10);
+      --accent-border: rgba(47, 85, 128, 0.28);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -100,11 +100,6 @@
       font-weight: 600;
       cursor: pointer;
       transition: border-color 180ms var(--ease-out), transform 180ms var(--ease-out);
-    }
-
-    .theme-btn:hover {
-      border-color: var(--accent);
-      transform: translateY(-1px);
     }
 
     .theme-btn:active {
@@ -203,10 +198,6 @@
       transition: transform 180ms var(--ease-out);
     }
 
-    .hero-actions a:hover {
-      transform: translateY(-1px);
-    }
-
     .hero-actions img {
       display: block;
       height: 24px;
@@ -302,11 +293,6 @@
       flex-direction: column;
       gap: 8px;
       transition: border-color 200ms var(--ease-out), transform 200ms var(--ease-out);
-    }
-
-    .proj-card:hover {
-      border-color: var(--accent);
-      transform: translateY(-2px);
     }
 
     .proj-card-head {
@@ -440,6 +426,20 @@
       text-decoration: underline;
     }
 
+    @media (hover: hover) and (pointer: fine) {
+      .theme-btn:hover {
+        border-color: var(--accent);
+        transform: translateY(-1px);
+      }
+      .hero-actions a:hover {
+        transform: translateY(-1px);
+      }
+      .proj-card:hover {
+        border-color: var(--accent);
+        transform: translateY(-2px);
+      }
+    }
+
     @media (max-width: 767px) {
       body { padding: 0; }
       .page { border: 0; border-radius: 0; padding: 20px 16px 32px; width: 100%; }
@@ -464,29 +464,29 @@
 <body>
   <main class="page">
     <nav class="site-nav" aria-label="Theme switcher">
-      <button type="button" class="theme-btn" id="themeToggle">Switch to Light Mode</button>
+      <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">Switch to Light Mode</button>
     </nav>
 
     <div class="title-banner">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.svg" />
         <source media="(prefers-color-scheme: light)" srcset="./assets/title-light.svg" />
-        <img id="titleImg" src="./assets/title-dark.svg" alt="SAZZY: ML and Systems Engineer" width="760" />
+        <img id="titleImg" src="./assets/title-dark.svg" alt="SAZZY: ML, RAG and Systems Engineer" width="760" />
       </picture>
     </div>
 
     <section class="hero" aria-label="Introduction">
       <div class="hero-avatar">
-        <img src="./assets/avatar.png" alt="Sajal Porey stylized portrait logo" width="184" height="184" />
+        <img src="./assets/avatar.png" alt="Sajal Porey stylized portrait" width="184" height="184" />
       </div>
       <div class="hero-copy">
         <h1>Sajal Porey</h1>
-        <p class="hero-lead">Computer Science Engineer building ML pipelines, local AI tools, and low-level systems.</p>
-        <p class="hero-body">From multithreaded C11 directory sync daemons and C++17 REST engines to hybrid chest X-ray screening models and multi-service quant platforms, I ship working software built for real bottlenecks.</p>
+        <p class="hero-lead">Computer Science Engineer building hybrid RAG, applied ML, and low-level systems.</p>
+        <p class="hero-body">Shipping local Qdrant RAG stacks, quant platforms, and multithreaded C11 sync daemons.</p>
         <div class="hero-actions">
-          <a href="https://portpolio-five-kappa.vercel.app/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-          <a href="https://www.linkedin.com/in/sajal-p-786263325/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-          <a href="mailto:sajal.porey20@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+          <a href="https://portpolio-five-kappa.vercel.app/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Portfolio-284A70?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+          <a href="https://www.linkedin.com/in/sajal-p-786263325/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/LinkedIn-284A70?style=flat-square" alt="LinkedIn" /></a>
+          <a href="mailto:sajal.porey20@gmail.com"><img src="https://img.shields.io/badge/Email-284A70?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
         </div>
       </div>
     </section>
@@ -504,11 +504,11 @@
           <td>Engineering Signal</td>
           <td>
             <div class="signal-row">
-              <span class="signal-chip">26 Public Repos</span>
-              <span class="signal-chip">936 Contributions</span>
-              <span class="signal-chip">720 Commits (12m)</span>
-              <span class="signal-chip">38d Longest Streak</span>
-              <span class="signal-chip">Kolkata, IN</span>
+              <span class="signal-chip">28 Repos</span>
+              <span class="signal-chip">1,151 Contribs</span>
+              <span class="signal-chip">864 Commits</span>
+              <span class="signal-chip">11 Stars</span>
+              <span class="signal-chip">1d / 38d Streak</span>
             </div>
           </td>
         </tr>
@@ -557,6 +557,7 @@
               <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
               <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
               <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+              <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
             </div>
           </td>
         </tr>
@@ -586,10 +587,27 @@
     <div class="proj-grid">
       <article class="proj-card">
         <div class="proj-card-head">
+          <h3>Documind-RAG</h3>
+        </div>
+        <p class="proj-sub">Local-First Hybrid RAG Engine</p>
+        <p class="proj-desc">React/Express gateway backed by MySQL 8.4 and FastAPI Qdrant + BM25 retrieval with RRF, BGE-M3 reranking, injection guards, and Gemma 3 citations.</p>
+        <div class="tag-row">
+          <span class="tech-tag">TypeScript</span>
+          <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">Qdrant / BM25</span>
+          <span class="tech-tag">Ollama</span>
+        </div>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/sazzyrocks/Documind-RAG" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-card-head">
           <h3>RedFox</h3>
         </div>
-        <p class="proj-sub">Multi-Service Quant &amp; ML Forecasting Platform</p>
-        <p class="proj-desc">Combines a React 19 UI, Node/Express/Drizzle + PostgreSQL + Redis backend, and a FastAPI ML engine (PyTorch LSTM, XGBoost, Scikit-learn) for portfolio risk analytics.</p>
+        <p class="proj-sub">Quant &amp; ML Forecasting Platform</p>
+        <p class="proj-desc">React 19 + TradingView UI, Node/Express/Drizzle + PostgreSQL + Redis backend, and FastAPI ML engine (PyTorch, XGBoost) for risk analytics.</p>
         <div class="tag-row">
           <span class="tech-tag">React 19</span>
           <span class="tech-tag">FastAPI</span>
@@ -603,27 +621,11 @@
 
       <article class="proj-card">
         <div class="proj-card-head">
-          <h3>ai_TB</h3>
-        </div>
-        <p class="proj-sub">Hybrid Medical Computer Vision Screening</p>
-        <p class="proj-desc">Pairs DenseNet121 and ConvNeXt V2 feature extractors to detect pulmonary tuberculosis lesions from chest X-rays for rapid radiological triage.</p>
-        <div class="tag-row">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">DenseNet121</span>
-          <span class="tech-tag">ConvNeXt V2</span>
-          <span class="tech-tag">Medical CV</span>
-        </div>
-        <div class="proj-links">
-          <a class="proj-link" href="https://github.com/sazzyrocks/ai_TB" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-      </article>
-
-      <article class="proj-card">
-        <div class="proj-card-head">
           <h3>RepoSync</h3>
+          <span class="proj-star">1 fork</span>
         </div>
-        <p class="proj-sub">Multithreaded C11 Linux Directory Sync Daemon</p>
-        <p class="proj-desc">OS-level POSIX C11 sync engine featuring a Git-like CLI, persistent TCP daemon, and lightweight web dashboard without external runtime overhead.</p>
+        <p class="proj-sub">Multithreaded C11 Sync Daemon</p>
+        <p class="proj-desc">POSIX C11 directory sync engine featuring a Git-like CLI, persistent TCP daemon, and web dashboard without external runtime overhead.</p>
         <div class="tag-row">
           <span class="tech-tag">C11</span>
           <span class="tech-tag">POSIX Threads</span>
@@ -637,11 +639,28 @@
 
       <article class="proj-card">
         <div class="proj-card-head">
+          <h3>TrackBuddy</h3>
+        </div>
+        <p class="proj-sub">C++17 Integer-Cent Expense Ledger</p>
+        <p class="proj-desc">Custom C++17 (cpp-httplib, OpenSSL JWT) REST server, MySQL 8.0 ledger, greedy debt simplification, and React 19 + Tailwind UI.</p>
+        <div class="tag-row">
+          <span class="tech-tag">C++17</span>
+          <span class="tech-tag">MySQL 8</span>
+          <span class="tech-tag">React 19</span>
+          <span class="tech-tag">OpenSSL JWT</span>
+        </div>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/sazzyrocks/TrackBuddy" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-card-head">
           <h3>Repo-Doctor</h3>
           <span class="proj-star">1 star</span>
         </div>
-        <p class="proj-sub">Zero-Backend GitHub Health Chrome Extension</p>
-        <p class="proj-desc">Injects repository health scores directly into GitHub pages, auditing dependencies via OSV.dev and generating CI/CD workflows client-side.</p>
+        <p class="proj-sub">GitHub Health Chrome Extension</p>
+        <p class="proj-desc">Injects 100-point stack-calibrated repo health scores into GitHub pages, auditing dependencies via OSV.dev and generating CI/CD workflows.</p>
         <div class="tag-row">
           <span class="tech-tag">TypeScript</span>
           <span class="tech-tag">Chrome Extension</span>
@@ -651,6 +670,23 @@
           <a class="proj-link" href="https://github.com/sazzyrocks/repo-doctor" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </article>
+
+      <article class="proj-card">
+        <div class="proj-card-head">
+          <h3>ai_TB</h3>
+        </div>
+        <p class="proj-sub">Medical Computer Vision Screening</p>
+        <p class="proj-desc">DenseNet121 and ConvNeXt V2 feature extractors detecting pulmonary tuberculosis lesions from chest X-rays for rapid radiological triage.</p>
+        <div class="tag-row">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">DenseNet121</span>
+          <span class="tech-tag">ConvNeXt V2</span>
+          <span class="tech-tag">Medical CV</span>
+        </div>
+        <div class="proj-links">
+          <a class="proj-link" href="https://github.com/sazzyrocks/ai_TB" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
     </div>
 
     <details>
@@ -658,10 +694,25 @@
       <div class="proj-grid">
         <article class="proj-card">
           <div class="proj-card-head">
+            <h3>FlowerVision</h3>
+          </div>
+          <p class="proj-desc">Multi-modal computer vision and tabular ML pipeline pairing PyTorch image models with serialized tabular classifiers.</p>
+          <div class="tag-row">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">PyTorch</span>
+            <span class="tech-tag">Tabular ML</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="https://github.com/sazzyrocks/FlowerVision" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-card-head">
             <h3>Legal Case Management</h3>
             <span class="proj-star">2 stars</span>
           </div>
-          <p class="proj-desc">MERN judicial workflow system with JWT auth, role-based access control (RBAC), client records, and hearing audit trails.</p>
+          <p class="proj-desc">MERN judicial workflow platform with JWT auth, bcrypt, Multer uploads, RBAC, and hearing audit trails.</p>
           <div class="tag-row">
             <span class="tech-tag">React</span>
             <span class="tech-tag">Node.js</span>
@@ -674,16 +725,34 @@
 
         <article class="proj-card">
           <div class="proj-card-head">
-            <h3>TrackBuddy</h3>
+            <h3>Debater</h3>
+            <span class="proj-star">2 stars</span>
           </div>
-          <p class="proj-desc">Group expense and bill-splitting platform backed by a custom C++17 REST server, MySQL 8.0, and React + Tailwind CSS.</p>
+          <p class="proj-desc">FastAPI + Streamlit + SQLite AI debate trainer with session persistence and LLM argument evaluation.</p>
           <div class="tag-row">
-            <span class="tech-tag">C++17</span>
-            <span class="tech-tag">MySQL 8</span>
-            <span class="tech-tag">React</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Streamlit</span>
           </div>
           <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/TrackBuddy" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="proj-link" href="https://github.com/sazzyrocks/debater" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-card-head">
+            <h3>Resu_Maker</h3>
+            <span class="proj-star">1 star</span>
+          </div>
+          <p class="proj-desc">AI resume builder, project verification, interview prep, and portfolio generator with live Vercel deployment.</p>
+          <div class="tag-row">
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">AI</span>
+            <span class="tech-tag">Web App</span>
+          </div>
+          <div class="proj-links">
+            <a class="proj-link" href="https://github.com/sazzyrocks/Resu_Maker" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="proj-link" href="https://resumaker-ten.vercel.app" target="_blank" rel="noopener">Live App <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
         </article>
 
@@ -691,7 +760,7 @@
           <div class="proj-card-head">
             <h3>Sazon (Autonomous AI Agent)</h3>
           </div>
-          <p class="proj-desc">Local-first autonomous AI desktop assistant running offline via Ollama with live SSE telemetry and Framer Motion UI.</p>
+          <p class="proj-desc">Offline Ollama desktop assistant (gemma4, llama3.2, mistral, deepseek-r1) with live SSE telemetry.</p>
           <div class="tag-row">
             <span class="tech-tag">Python</span>
             <span class="tech-tag">Ollama</span>
@@ -706,7 +775,7 @@
           <div class="proj-card-head">
             <h3>Semantic Resume Ranker</h3>
           </div>
-          <p class="proj-desc">NLP resume analysis and job-matching pipeline using dense sentence embeddings, skill taxonomy extraction, and TF-IDF similarity.</p>
+          <p class="proj-desc">NLP resume analysis and job matching via dense sentence embeddings, skill taxonomy, and TF-IDF.</p>
           <div class="tag-row">
             <span class="tech-tag">Python</span>
             <span class="tech-tag">NLP</span>
@@ -721,7 +790,7 @@
           <div class="proj-card-head">
             <h3>CineMatch AI</h3>
           </div>
-          <p class="proj-desc">Hybrid movie recommendation engine pairing machine learning ranking models with FastAPI and a React TypeScript frontend.</p>
+          <p class="proj-desc">Hybrid movie recommendation engine pairing ML ranking models with FastAPI and React TypeScript.</p>
           <div class="tag-row">
             <span class="tech-tag">Python</span>
             <span class="tech-tag">FastAPI</span>
@@ -736,7 +805,7 @@
           <div class="proj-card-head">
             <h3>Enterprise Project Management</h3>
           </div>
-          <p class="proj-desc">Full-scale operations platform with HR approval workflows, RBAC, attendance logging, and relational payroll management.</p>
+          <p class="proj-desc">Operations platform with HR approval workflows, RBAC, attendance logging, and relational payroll.</p>
           <div class="tag-row">
             <span class="tech-tag">React</span>
             <span class="tech-tag">Node.js</span>
@@ -744,39 +813,6 @@
           </div>
           <div class="proj-links">
             <a class="proj-link" href="https://github.com/sazzyrocks/project_management_system" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>Debater</h3>
-            <span class="proj-star">2 stars</span>
-          </div>
-          <p class="proj-desc">AI debate training platform featuring session persistence, structured API endpoints, and automated LLM argument evaluation.</p>
-          <div class="tag-row">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">LLM</span>
-            <span class="tech-tag">APIs</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/debater" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>Resu_Maker</h3>
-            <span class="proj-star">1 star</span>
-          </div>
-          <p class="proj-desc">AI resume builder, project verification, interview preparation, and portfolio generator with a live web deployment.</p>
-          <div class="tag-row">
-            <span class="tech-tag">TypeScript</span>
-            <span class="tech-tag">AI</span>
-            <span class="tech-tag">Web App</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/Resu_Maker" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            <a class="proj-link" href="https://resumaker-ten.vercel.app" target="_blank" rel="noopener">Live App <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
         </article>
       </div>
@@ -815,6 +851,7 @@
       document.documentElement.setAttribute('data-theme', theme);
       const isDark = theme === 'dark';
       btn.textContent = isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode';
+      btn.setAttribute('aria-pressed', String(!isDark));
 
       document.querySelectorAll('picture').forEach(pic => {
         const sources = pic.querySelectorAll('source');

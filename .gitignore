@@ -1,0 +1,9 @@
+# Local preview & design-system artifacts
+preview.html
+tokens.css
+base.css
+PRODUCT.md
+
+# Tooling caches & diagnostics
+.hallmark/
+.impeccable/

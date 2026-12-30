@@ -3,45 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="GitHub profile showcase for Sajal Porey (sazzyrocks): hybrid RAG systems, applied machine learning, local AI, and low-level systems engineering.">
+  <meta name="description" content="GitHub profile showcase for Sajal Porey (sazzyrocks): hybrid RAG stacks, quant ML pipelines, and C11/C++17 systems.">
   <title>Sajal Porey (@sazzyrocks) | ML, RAG &amp; Systems Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    /* Hallmark · v2.0.0 · theme: steel-cobalt-editorial (by request) · surface: absolute · posture: restrained · hero: asymmetric-split · nav: inline-toggle · footer: mast */
-    /* critique: calm steel-cobalt and slate palette harmonized across avatar ring, title/wave SVGs, and badges; 4px spacing scale; zero orange/neon or literal colors outside theme blocks */
+    /* Hallmark · v2.0.0 · theme: emerald-terminal (by request) · surface: absolute · posture: restrained · hero: centered-terminal · nav: inline-toggle · footer: mast */
+    /* critique: deep dark slate and muted emerald/mint palette harmonized across neofetch SVG, Reach Me badges, and cards; 4px spacing scale; zero orange/neon or literal colors outside theme blocks */
     :root, [data-theme="dark"] {
       --font-display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-      --bg-outer: #090D14;
-      --bg-canvas: #0E131D;
-      --bg-surface: #141B29;
-      --bg-pill: #1A2334;
-      --border: #243044;
-      --text-primary: #EDF1F7;
-      --text-body: #C5CFDE;
-      --text-muted: #8896AC;
-      --accent: #5B82B2;
-      --accent-text: #7BA3D1;
-      --accent-tint: rgba(91, 130, 178, 0.14);
-      --accent-border: rgba(123, 163, 209, 0.32);
+      --bg-outer: #0A0E12;
+      --bg-canvas: #0F141A;
+      --bg-surface: #151C24;
+      --bg-pill: #1B242E;
+      --border: #25303C;
+      --text-primary: #E6EDF3;
+      --text-body: #BAC6D3;
+      --text-muted: #7F8E9E;
+      --accent: #3D8B6E;
+      --accent-text: #67B89A;
+      --accent-tint: rgba(61, 139, 110, 0.14);
+      --accent-border: rgba(103, 184, 154, 0.30);
       --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
     }
 
     [data-theme="light"] {
-      --bg-outer: #ECEFF4;
-      --bg-canvas: #FAFBFD;
-      --bg-surface: #F2F5F9;
-      --bg-pill: #E7ECF3;
-      --border: #D3DCE8;
-      --text-primary: #121824;
-      --text-body: #2E3848;
-      --text-muted: #515F75;
-      --accent: #2F5580;
-      --accent-text: #284A70;
-      --accent-tint: rgba(47, 85, 128, 0.10);
-      --accent-border: rgba(47, 85, 128, 0.28);
+      --bg-outer: #EBF0EE;
+      --bg-canvas: #F9FBFA;
+      --bg-surface: #F1F5F3;
+      --bg-pill: #E4EBE8;
+      --border: #CDD8D3;
+      --text-primary: #111A17;
+      --text-body: #2C3935;
+      --text-muted: #4E5E58;
+      --accent: #256B52;
+      --accent-text: #1F5E48;
+      --accent-tint: rgba(37, 107, 82, 0.10);
+      --accent-border: rgba(37, 107, 82, 0.28);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -85,7 +85,7 @@
       justify-content: flex-end;
       align-items: center;
       gap: 12px;
-      margin-bottom: 12px;
+      margin-bottom: 16px;
     }
 
     .theme-btn {
@@ -112,89 +112,40 @@
       transform: none;
     }
 
-    .theme-btn:focus-visible, a:focus-visible, summary:focus-visible {
+    .theme-btn:focus-visible, a:focus-visible {
       outline: 2px solid var(--accent);
       outline-offset: 2px;
     }
 
-    .title-banner {
-      text-align: center;
-      margin-bottom: 20px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .title-banner img {
-      max-width: 100%;
-      height: auto;
-      display: inline-block;
-    }
-
     .hero {
-      display: grid;
-      grid-template-columns: 196px minmax(0, 1fr);
-      gap: 28px;
-      align-items: center;
-      padding: 12px 0 28px;
+      padding-bottom: 24px;
       border-bottom: 1px solid var(--border);
+      text-align: center;
     }
 
-    .hero-avatar {
-      display: flex;
-      justify-content: center;
-      align-items: center;
+    .neofetch-frame {
+      margin: 0 auto 16px;
     }
 
-    .hero-avatar img {
-      width: 184px;
-      height: 184px;
-      border-radius: 50%;
-      object-fit: cover;
+    .neofetch-frame img {
       display: block;
-    }
-
-    .hero-copy {
-      min-width: 0;
-    }
-
-    .hero-copy h1 {
-      margin: 0 0 8px;
-      font-size: clamp(28px, 4vw, 36px);
-      font-weight: 800;
-      line-height: 1.1;
-      letter-spacing: -0.025em;
-      color: var(--text-primary);
-      text-wrap: balance;
-      overflow-wrap: break-word;
-      min-width: 0;
-    }
-
-    .hero-lead {
-      margin: 0 0 12px;
-      font-size: 16.5px;
-      font-weight: 600;
-      color: var(--text-primary);
-      line-height: 1.45;
-    }
-
-    .hero-body {
-      margin: 0 0 16px;
-      font-size: 15px;
-      color: var(--text-body);
-      max-width: 62ch;
+      width: 100%;
+      height: auto;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       align-items: center;
       gap: 8px;
+      margin-bottom: 12px;
     }
 
     .hero-actions a {
       display: inline-flex;
       align-items: center;
-      border-radius: 6px;
+      border-radius: 4px;
       transition: transform 180ms var(--ease-out);
     }
 
@@ -203,9 +154,31 @@
       height: 24px;
     }
 
+    .hero-title {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 3.6vw, 34px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      text-wrap: balance;
+      overflow-wrap: break-word;
+      min-width: 0;
+    }
+
+    .hero-summary {
+      margin: 0 auto;
+      font-size: 15.5px;
+      font-weight: 600;
+      color: var(--text-primary);
+      max-width: 64ch;
+      overflow-wrap: break-word;
+      min-width: 0;
+    }
+
     .section-head {
       margin: 28px 0 16px;
-      font-size: 20px;
+      font-size: 22px;
       font-weight: 700;
       color: var(--text-primary);
       letter-spacing: -0.015em;
@@ -220,7 +193,7 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
-      margin-bottom: 20px;
+      margin-bottom: 24px;
     }
 
     .spec-table th, .spec-table td {
@@ -264,17 +237,6 @@
       font-size: 13px;
       font-weight: 600;
       white-space: nowrap;
-    }
-
-    .wave-divider {
-      margin: 24px 0;
-      text-align: center;
-    }
-
-    .wave-divider img {
-      display: block;
-      width: 100%;
-      height: auto;
     }
 
     .proj-grid {
@@ -377,26 +339,6 @@
       flex-shrink: 0;
     }
 
-    details {
-      background-color: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      margin-top: 12px;
-    }
-
-    details summary {
-      color: var(--text-primary);
-      font-weight: 600;
-      font-size: 15px;
-      cursor: pointer;
-    }
-
-    details[open] .proj-grid {
-      margin-top: 16px;
-      margin-bottom: 0;
-    }
-
     .pacman-box {
       text-align: center;
       margin: 12px 0 20px;
@@ -443,9 +385,6 @@
     @media (max-width: 767px) {
       body { padding: 0; }
       .page { border: 0; border-radius: 0; padding: 20px 16px 32px; width: 100%; }
-      .hero { grid-template-columns: minmax(0, 1fr); gap: 20px; text-align: left; }
-      .hero-avatar { justify-content: flex-start; }
-      .hero-avatar img { width: 132px; height: 132px; }
       .proj-grid { grid-template-columns: minmax(0, 1fr); }
       .spec-table, .spec-table thead, .spec-table tbody, .spec-table tr, .spec-table th, .spec-table td {
         display: block;
@@ -467,28 +406,21 @@
       <button type="button" class="theme-btn" id="themeToggle" aria-pressed="false">Switch to Light Mode</button>
     </nav>
 
-    <div class="title-banner">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/title-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/title-light.svg" />
-        <img id="titleImg" src="./assets/title-dark.svg" alt="SAZZY: ML, RAG and Systems Engineer" width="760" />
-      </picture>
-    </div>
-
     <section class="hero" aria-label="Introduction">
-      <div class="hero-avatar">
-        <img src="./assets/avatar.png" alt="Sajal Porey stylized portrait" width="184" height="184" />
+      <div class="neofetch-frame">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch-light.svg" />
+          <img id="neofetchImg" src="./assets/neofetch-dark.svg" alt="Sajal Porey (sazzyrocks) terminal system summary: Applied ML, Hybrid RAG, and Systems Engineering" width="100%" />
+        </picture>
       </div>
-      <div class="hero-copy">
-        <h1>Sajal Porey</h1>
-        <p class="hero-lead">Computer Science Engineer building hybrid RAG, applied ML, and low-level systems.</p>
-        <p class="hero-body">Shipping local Qdrant RAG stacks, quant platforms, and multithreaded C11 sync daemons.</p>
-        <div class="hero-actions">
-          <a href="https://portpolio-five-kappa.vercel.app/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Portfolio-284A70?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-          <a href="https://www.linkedin.com/in/sajal-p-786263325/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/LinkedIn-284A70?style=flat-square" alt="LinkedIn" /></a>
-          <a href="mailto:sajal.porey20@gmail.com"><img src="https://img.shields.io/badge/Email-284A70?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-        </div>
+      <div class="hero-actions">
+        <a href="https://portpolio-five-kappa.vercel.app/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Portfolio-256B52?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/sajal-p-786263325/" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/LinkedIn-1B242E?style=flat-square" alt="LinkedIn" /></a>
+        <a href="mailto:sajal.porey20@gmail.com"><img src="https://img.shields.io/badge/Email-256B52?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
       </div>
+      <h1 class="hero-title">Sajal Porey</h1>
+      <p class="hero-summary">Shipping local Qdrant RAG stacks, quant ML pipelines, and C11/C++17 systems.</p>
     </section>
 
     <h2 class="section-head">Profile &amp; Stack</h2>
@@ -505,10 +437,10 @@
           <td>
             <div class="signal-row">
               <span class="signal-chip">28 Repos</span>
-              <span class="signal-chip">1,151 Contribs</span>
-              <span class="signal-chip">864 Commits</span>
+              <span class="signal-chip">1,158 Contribs</span>
+              <span class="signal-chip">871 Commits</span>
               <span class="signal-chip">11 Stars</span>
-              <span class="signal-chip">1d / 38d Streak</span>
+              <span class="signal-chip">2d / 38d Streak</span>
             </div>
           </td>
         </tr>
@@ -574,14 +506,6 @@
         </tr>
       </tbody>
     </table>
-
-    <div class="wave-divider">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg" />
-        <img class="waveImg" src="./assets/wave-dark.svg" alt="" width="100%" />
-      </picture>
-    </div>
 
     <h2 class="section-head">Selected Engineering Work</h2>
     <div class="proj-grid">
@@ -689,143 +613,6 @@
       </article>
     </div>
 
-    <details>
-      <summary>More Shipped Systems &amp; AI Projects (8 Repositories)</summary>
-      <div class="proj-grid">
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>FlowerVision</h3>
-          </div>
-          <p class="proj-desc">Multi-modal computer vision and tabular ML pipeline pairing PyTorch image models with serialized tabular classifiers.</p>
-          <div class="tag-row">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">PyTorch</span>
-            <span class="tech-tag">Tabular ML</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/FlowerVision" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>Legal Case Management</h3>
-            <span class="proj-star">2 stars</span>
-          </div>
-          <p class="proj-desc">MERN judicial workflow platform with JWT auth, bcrypt, Multer uploads, RBAC, and hearing audit trails.</p>
-          <div class="tag-row">
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">Node.js</span>
-            <span class="tech-tag">MongoDB</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/legal_case_management" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>Debater</h3>
-            <span class="proj-star">2 stars</span>
-          </div>
-          <p class="proj-desc">FastAPI + Streamlit + SQLite AI debate trainer with session persistence and LLM argument evaluation.</p>
-          <div class="tag-row">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">FastAPI</span>
-            <span class="tech-tag">Streamlit</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/debater" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>Resu_Maker</h3>
-            <span class="proj-star">1 star</span>
-          </div>
-          <p class="proj-desc">AI resume builder, project verification, interview prep, and portfolio generator with live Vercel deployment.</p>
-          <div class="tag-row">
-            <span class="tech-tag">TypeScript</span>
-            <span class="tech-tag">AI</span>
-            <span class="tech-tag">Web App</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/Resu_Maker" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            <a class="proj-link" href="https://resumaker-ten.vercel.app" target="_blank" rel="noopener">Live App <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>Sazon (Autonomous AI Agent)</h3>
-          </div>
-          <p class="proj-desc">Offline Ollama desktop assistant (gemma4, llama3.2, mistral, deepseek-r1) with live SSE telemetry.</p>
-          <div class="tag-row">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Ollama</span>
-            <span class="tech-tag">SSE</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/autonomous-ai-agent" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>Semantic Resume Ranker</h3>
-          </div>
-          <p class="proj-desc">NLP resume analysis and job matching via dense sentence embeddings, skill taxonomy, and TF-IDF.</p>
-          <div class="tag-row">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">NLP</span>
-            <span class="tech-tag">Embeddings</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/NLP_PYTHON" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>CineMatch AI</h3>
-          </div>
-          <p class="proj-desc">Hybrid movie recommendation engine pairing ML ranking models with FastAPI and React TypeScript.</p>
-          <div class="tag-row">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">FastAPI</span>
-            <span class="tech-tag">React</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/ml_recommendation_system" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-
-        <article class="proj-card">
-          <div class="proj-card-head">
-            <h3>Enterprise Project Management</h3>
-          </div>
-          <p class="proj-desc">Operations platform with HR approval workflows, RBAC, attendance logging, and relational payroll.</p>
-          <div class="tag-row">
-            <span class="tech-tag">React</span>
-            <span class="tech-tag">Node.js</span>
-            <span class="tech-tag">MySQL</span>
-          </div>
-          <div class="proj-links">
-            <a class="proj-link" href="https://github.com/sazzyrocks/project_management_system" target="_blank" rel="noopener">Repository <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          </div>
-        </article>
-      </div>
-    </details>
-
-    <div class="wave-divider">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg" />
-        <img class="waveImg" src="./assets/wave-dark.svg" alt="" width="100%" />
-      </picture>
-    </div>
-
     <h2 class="section-head">Contribution Activity</h2>
     <div class="pacman-box">
       <picture>
@@ -843,9 +630,8 @@
 
   <script>
     const btn = document.getElementById('themeToggle');
-    const titleImg = document.getElementById('titleImg');
+    const neofetchImg = document.getElementById('neofetchImg');
     const pacmanImg = document.getElementById('pacmanImg');
-    const waveImgs = document.querySelectorAll('.waveImg');
 
     function applyTheme(theme) {
       document.documentElement.setAttribute('data-theme', theme);
@@ -860,8 +646,7 @@
           sources[1].setAttribute('media', isDark ? 'not all' : 'all');
         }
       });
-      titleImg.src = isDark ? './assets/title-dark.svg' : './assets/title-light.svg';
-      waveImgs.forEach(w => { w.src = isDark ? './assets/wave-dark.svg' : './assets/wave-light.svg'; });
+      neofetchImg.src = isDark ? './assets/neofetch-dark.svg' : './assets/neofetch-light.svg';
       pacmanImg.src = isDark
         ? 'https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph-dark.svg?v=2'
         : 'https://raw.githubusercontent.com/sazzyrocks/sazzyrocks/output/pacman-contribution-graph.svg?v=2';

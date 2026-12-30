@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 390" width="920" height="390" fill="none" role="img" aria-label="Sajal Porey (sazzyrocks) Sobel-edge ASCII portrait and engineering profile">
+  <title>Sajal Porey — Machine Learning, Hybrid RAG &amp; Systems Engineer</title>
+  <defs>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E9F0EB" stop-opacity="0.25" />
+      <stop offset="50%" stop-color="#D4E1DA" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#E9F0EB" stop-opacity="0.25" />
+    </linearGradient>
+  </defs>
+  <style>
+    .display {
+      font-family: "Clash Display", "Onest", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .sans {
+      font-family: "Onest", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .ascii {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      font-size: 9.0px;
+      font-weight: 600;
+    }
+  </style>
+
+  <!-- Borderless Paper Canvas -->
+  <rect x="0" y="0" width="920" height="390" rx="12" fill="#F3F8F5" />
+
+  <!-- Left 44%: Borderless Shaded ASCII Specimen + Top Sheen + 8 Swatches -->
+  <rect x="28" y="16" width="328" height="18" rx="4" fill="url(#sheen)" />
+  <g>
+    <text class="ascii" x="28" y="54.0" xml:space="preserve">                            <tspan fill="#2C3933">MHHM</tspan>                            </text>
+    <text class="ascii" x="28" y="63.8" xml:space="preserve">                    <tspan fill="#DCE5DF">.</tspan><tspan fill="#CEDAD3">.</tspan><tspan fill="#2C3933">G</tspan> <tspan fill="#2C3933">M</tspan><tspan fill="#53635B">hh|</tspan><tspan fill="#2C3933">G</tspan><tspan fill="#101A14">##</tspan><tspan fill="#2C3933">|-/\</tspan><tspan fill="#101A14">SSS</tspan><tspan fill="#2C3933">HM</tspan>  <tspan fill="#101A14">#</tspan>        <tspan fill="#DCE5DF">;</tspan>        </text>
+    <text class="ascii" x="28" y="73.6" xml:space="preserve">     <tspan fill="#DCE5DF">;</tspan>  <tspan fill="#DCE5DF">:</tspan> <tspan fill="#DCE5DF">.</tspan>   <tspan fill="#DCE5DF">.:</tspan> <tspan fill="#CEDAD3">I</tspan><tspan fill="#2C3933">M</tspan><tspan fill="#CEDAD3">,:</tspan><tspan fill="#2C3933">H----</tspan><tspan fill="#101A14">S##S</tspan><tspan fill="#2C3933">\G</tspan><tspan fill="#101A14">##</tspan><tspan fill="#2C3933">G//G-G\\GG</tspan>     <tspan fill="#DCE5DF">I</tspan>          </text>
+    <text class="ascii" x="28" y="83.4" xml:space="preserve"> <tspan fill="#DCE5DF">.</tspan>       <tspan fill="#DCE5DF">,</tspan>     <tspan fill="#2C3933">GM-</tspan><tspan fill="#53635B">\</tspan><tspan fill="#2C3933">/GG/</tspan><tspan fill="#101A14">S#SS9##</tspan><tspan fill="#2C3933">GG-</tspan><tspan fill="#101A14">S##SSS#/</tspan><tspan fill="#2C3933">-\|MH</tspan>              </text>
+    <text class="ascii" x="28" y="93.2" xml:space="preserve">              <tspan fill="#2C3933">G/</tspan><tspan fill="#53635B">\</tspan><tspan fill="#2C3933">/GG</tspan><tspan fill="#101A14">S##9#9##9#999SS##S</tspan><tspan fill="#2C3933">\</tspan><tspan fill="#101A14">S###</tspan><tspan fill="#2C3933">G--\</tspan>             </text>
+    <text class="ascii" x="28" y="103.0" xml:space="preserve">          <tspan fill="#101A14">#</tspan><tspan fill="#53635B">|M</tspan><tspan fill="#2C3933">H</tspan><tspan fill="#53635B">\</tspan><tspan fill="#2C3933">//</tspan><tspan fill="#101A14">##9##9#9B9999###99#99B9#9###</tspan><tspan fill="#2C3933">||</tspan><tspan fill="#CEDAD3">;</tspan> <tspan fill="#CEDAD3">,</tspan> <tspan fill="#DCE5DF">,</tspan>        </text>
+    <text class="ascii" x="28" y="112.8" xml:space="preserve">       <tspan fill="#CEDAD3">.</tspan> <tspan fill="#CEDAD3">;</tspan><tspan fill="#2C3933">-</tspan><tspan fill="#53635B">||</tspan><tspan fill="#101A14">S</tspan><tspan fill="#2C3933">GG</tspan><tspan fill="#101A14">#####99999999#999999B9999###S</tspan><tspan fill="#2C3933">/-</tspan>  <tspan fill="#CEDAD3">;</tspan>  <tspan fill="#CEDAD3">.</tspan>   <tspan fill="#DCE5DF">;</tspan>   </text>
+    <text class="ascii" x="28" y="122.6" xml:space="preserve">         <tspan fill="#2C3933">|</tspan><tspan fill="#53635B">-</tspan><tspan fill="#2C3933">|S</tspan><tspan fill="#101A14">#99#9####99999##99###S</tspan><tspan fill="#2C3933">G</tspan><tspan fill="#101A14">S#999999#</tspan><tspan fill="#2C3933">|</tspan>  <tspan fill="#CEDAD3">;  ,</tspan> <tspan fill="#CEDAD3">,</tspan> <tspan fill="#DCE5DF">I</tspan>   <tspan fill="#DCE5DF">I</tspan></text>
+    <text class="ascii" x="28" y="132.4" xml:space="preserve">   <tspan fill="#DCE5DF">.</tspan> <tspan fill="#CEDAD3">. .</tspan> <tspan fill="#101A14">S</tspan><tspan fill="#2C3933">\\G</tspan><tspan fill="#101A14">###9SSS#SSS</tspan><tspan fill="#2C3933">GHHHM</tspan><tspan fill="#53635B">h</tspan><tspan fill="#2C3933">MHMM</tspan><tspan fill="#53635B">hM</tspan><tspan fill="#2C3933">HHHG</tspan><tspan fill="#101A14">999S#</tspan><tspan fill="#2C3933">H</tspan><tspan fill="#CEDAD3">I;I:</tspan>    <tspan fill="#CEDAD3">I</tspan>    <tspan fill="#DCE5DF">I</tspan></text>
+    <text class="ascii" x="28" y="142.2" xml:space="preserve">   <tspan fill="#DCE5DF">I</tspan>    <tspan fill="#CEDAD3">.</tspan> <tspan fill="#CEDAD3">:</tspan><tspan fill="#2C3933">HGGG/</tspan><tspan fill="#101A14">S#</tspan><tspan fill="#2C3933">-GM</tspan><tspan fill="#101A14">S</tspan><tspan fill="#53635B">|</tspan><tspan fill="#2C3933">MH</tspan><tspan fill="#53635B">Mh3333hhh33\h3h\</tspan><tspan fill="#101A14">9#9#</tspan><tspan fill="#BAC7C0">.</tspan>  <tspan fill="#CEDAD3">:</tspan> <tspan fill="#CEDAD3">,,</tspan>  <tspan fill="#CEDAD3">:</tspan> <tspan fill="#DCE5DF">:</tspan> <tspan fill="#DCE5DF">,</tspan> </text>
+    <text class="ascii" x="28" y="152.0" xml:space="preserve"> <tspan fill="#DCE5DF">I</tspan>     <tspan fill="#CEDAD3">.;</tspan> <tspan fill="#CEDAD3">,</tspan>  <tspan fill="#BAC7C0">:,:.</tspan><tspan fill="#53635B">h3</tspan><tspan fill="#2C3933">M</tspan><tspan fill="#53635B">hh335533333hh533</tspan><tspan fill="#2C3933">\M</tspan><tspan fill="#53635B">h35</tspan><tspan fill="#101A14">##9</tspan><tspan fill="#2C3933">G</tspan>  <tspan fill="#BAC7C0">.:</tspan><tspan fill="#CEDAD3">:.</tspan>       <tspan fill="#DCE5DF">; </tspan></text>
+    <text class="ascii" x="28" y="161.8" xml:space="preserve">          <tspan fill="#BAC7C0">I</tspan>     <tspan fill="#889990">5</tspan><tspan fill="#53635B">h3h3</tspan><tspan fill="#889990">555</tspan><tspan fill="#53635B">55533333h33h3535h</tspan><tspan fill="#101A14">9#S</tspan><tspan fill="#BAC7C0">,</tspan>  <tspan fill="#BAC7C0">I,I</tspan><tspan fill="#CEDAD3">I </tspan>      <tspan fill="#DCE5DF">,</tspan> </text>
+    <text class="ascii" x="28" y="171.6" xml:space="preserve"><tspan fill="#DCE5DF">::</tspan> <tspan fill="#CEDAD3">,</tspan>    <tspan fill="#CEDAD3">; </tspan> <tspan fill="#BAC7C0">I</tspan> <tspan fill="#BAC7C0">I</tspan>  <tspan fill="#2C3933">M-</tspan><tspan fill="#101A14">S</tspan><tspan fill="#2C3933">H</tspan><tspan fill="#53635B">h5555533333hh3533355</tspan><tspan fill="#101A14">S99</tspan><tspan fill="#2C3933">/</tspan><tspan fill="#BAC7C0"> II</tspan> <tspan fill="#BAC7C0">I</tspan> <tspan fill="#CEDAD3">.;</tspan>  <tspan fill="#CEDAD3">.</tspan> <tspan fill="#CEDAD3">:</tspan>   </text>
+    <text class="ascii" x="28" y="181.4" xml:space="preserve">      <tspan fill="#CEDAD3">.</tspan> <tspan fill="#CEDAD3">.</tspan>  <tspan fill="#BAC7C0">I</tspan>  <tspan fill="#BAC7C0"> ;,</tspan><tspan fill="#53635B">\h-</tspan><tspan fill="#2C3933">\H</tspan><tspan fill="#53635B">3533333hhhhh555555</tspan><tspan fill="#101A14">S9#</tspan><tspan fill="#2C3933">|</tspan><tspan fill="#BAC7C0">:.,</tspan>      <tspan fill="#CEDAD3">.</tspan> <tspan fill="#CEDAD3">;</tspan>  <tspan fill="#DCE5DF">,</tspan> </text>
+    <text class="ascii" x="28" y="191.2" xml:space="preserve"> <tspan fill="#DCE5DF">I</tspan><tspan fill="#CEDAD3">; </tspan> <tspan fill="#CEDAD3">;</tspan> <tspan fill="#CEDAD3">;</tspan>  <tspan fill="#BAC7C0">I.</tspan> <tspan fill="#BAC7C0">;:</tspan>  <tspan fill="#BAC7C0">I</tspan><tspan fill="#2C3933">/G</tspan><tspan fill="#53635B">55333hM</tspan><tspan fill="#2C3933">MHHHGGG</tspan><tspan fill="#53635B">M355553</tspan><tspan fill="#2C3933">H</tspan><tspan fill="#101A14">#</tspan><tspan fill="#2C3933">G</tspan>  <tspan fill="#BAC7C0">,</tspan>  <tspan fill="#BAC7C0">:,</tspan><tspan fill="#CEDAD3">.</tspan> <tspan fill="#CEDAD3">I;</tspan>     </text>
+    <text class="ascii" x="28" y="201.0" xml:space="preserve">     <tspan fill="#CEDAD3">::</tspan>   <tspan fill="#BAC7C0">.</tspan> <tspan fill="#BAC7C0">;</tspan>  <tspan fill="#BAC7C0">: ;</tspan><tspan fill="#2C3933">|</tspan><tspan fill="#101A14">#</tspan><tspan fill="#2C3933">GGHG</tspan><tspan fill="#101A14">S##SS</tspan><tspan fill="#2C3933">GHM</tspan><tspan fill="#53635B">hh33555335</tspan><tspan fill="#2C3933">\\</tspan><tspan fill="#BAC7C0">.,</tspan> <tspan fill="#BAC7C0"> ,,:</tspan>      <tspan fill="#CEDAD3">I</tspan>  </text>
+    <text class="ascii" x="28" y="210.8" xml:space="preserve">          <tspan fill="#BAC7C0">:</tspan>   <tspan fill="#BAC7C0">,..:</tspan><tspan fill="#2C3933">G</tspan><tspan fill="#101A14">S####</tspan><tspan fill="#BAC7C0">;</tspan><tspan fill="#2C3933">H</tspan><tspan fill="#53635B">\|</tspan><tspan fill="#2C3933">MM</tspan><tspan fill="#53635B">h333335553333</tspan><tspan fill="#2C3933">\</tspan><tspan fill="#889990">A</tspan>     <tspan fill="#BAC7C0">.</tspan>   <tspan fill="#CEDAD3">;</tspan> <tspan fill="#CEDAD3">;I</tspan>  </text>
+    <text class="ascii" x="28" y="220.6" xml:space="preserve">        <tspan fill="#CEDAD3">.</tspan> <tspan fill="#BAC7C0">I</tspan>  <tspan fill="#BAC7C0">. ;,,I</tspan> <tspan fill="#BAC7C0">:;:I</tspan> <tspan fill="#889990">A2</tspan><tspan fill="#2C3933">GHHM</tspan><tspan fill="#53635B">h33335</tspan><tspan fill="#889990">5</tspan><tspan fill="#53635B">3h33</tspan><tspan fill="#2C3933">M</tspan><tspan fill="#53635B">/</tspan><tspan fill="#889990">AX</tspan><tspan fill="#BAC7C0">:</tspan> <tspan fill="#BAC7C0">.</tspan>  <tspan fill="#CEDAD3">,;</tspan>  <tspan fill="#CEDAD3">; </tspan>   </text>
+    <text class="ascii" x="28" y="230.4" xml:space="preserve">     <tspan fill="#CEDAD3">:..</tspan>  <tspan fill="#BAC7C0">;</tspan>  <tspan fill="#BAC7C0">.;.;</tspan> <tspan fill="#BAC7C0">I,</tspan><tspan fill="#889990">AAA2</tspan><tspan fill="#53635B">5</tspan><tspan fill="#889990">AA2</tspan><tspan fill="#53635B">M</tspan><tspan fill="#2C3933">GHMM</tspan><tspan fill="#53635B">hh3</tspan><tspan fill="#889990">55</tspan><tspan fill="#53635B">Mh</tspan><tspan fill="#2C3933">M</tspan><tspan fill="#53635B">3</tspan><tspan fill="#889990">2AAX22</tspan> <tspan fill="#BAC7C0">:</tspan><tspan fill="#CEDAD3">:</tspan> <tspan fill="#CEDAD3">I</tspan>  <tspan fill="#CEDAD3">,</tspan>  <tspan fill="#DCE5DF">:</tspan> </text>
+    <text class="ascii" x="28" y="240.2" xml:space="preserve">    <tspan fill="#53635B">hhhh</tspan><tspan fill="#CEDAD3">,</tspan>  <tspan fill="#BAC7C0">.</tspan> <tspan fill="#889990">A2AAAAA5AA</tspan><tspan fill="#53635B">3</tspan><tspan fill="#889990">22AA</tspan><tspan fill="#53635B">533</tspan><tspan fill="#2C3933">HGHH</tspan><tspan fill="#53635B">353h</tspan><tspan fill="#889990">5AAAAAA22AAAAA</tspan><tspan fill="#CEDAD3">;</tspan>      </text>
+    <text class="ascii" x="28" y="250.0" xml:space="preserve"> <tspan fill="#DCE5DF">:</tspan> <tspan fill="#53635B">hh</tspan><tspan fill="#889990">52AAAXAAAAXA2X2AX2525</tspan><tspan fill="#53635B">h</tspan><tspan fill="#2C3933">/</tspan><tspan fill="#101A14">9#S</tspan><tspan fill="#2C3933">M</tspan><tspan fill="#53635B">Mh</tspan><tspan fill="#2C3933">H</tspan><tspan fill="#889990">522</tspan><tspan fill="#53635B">M</tspan><tspan fill="#101A14">S</tspan><tspan fill="#2C3933">M</tspan><tspan fill="#53635B">5</tspan><tspan fill="#889990">AA2</tspan><tspan fill="#53635B">5</tspan><tspan fill="#889990">2AXAAAAAAAAA</tspan>  </text>
+    <text class="ascii" x="28" y="259.8" xml:space="preserve">  <tspan fill="#DCE5DF">,</tspan><tspan fill="#889990">AAAAAAAAAA2222AA2AA2A2</tspan><tspan fill="#53635B">5</tspan><tspan fill="#889990">2</tspan><tspan fill="#53635B">5\</tspan><tspan fill="#2C3933">M</tspan><tspan fill="#101A14">###</tspan><tspan fill="#2C3933">G</tspan><tspan fill="#101A14">S#S99</tspan><tspan fill="#2C3933">GHM</tspan><tspan fill="#53635B">|</tspan><tspan fill="#889990">A2AAAAAAAAAXXXXX</tspan> </text>
+    <text class="ascii" x="28" y="269.6" xml:space="preserve">  <tspan fill="#889990">XAAAAA22AAAA22AAAA2A22225A2</tspan><tspan fill="#53635B">53h</tspan><tspan fill="#2C3933">M</tspan><tspan fill="#101A14">S####</tspan><tspan fill="#53635B">h55</tspan><tspan fill="#889990">255AAAAAAXAAXAXX</tspan> <tspan fill="#DCE5DF">:</tspan> </text>
+    <text class="ascii" x="28" y="279.4" xml:space="preserve">    <tspan fill="#889990">22AA22AA2AA2AAAAAA222A22A2</tspan><tspan fill="#53635B">5</tspan><tspan fill="#889990">A2</tspan><tspan fill="#101A14">##S#</tspan><tspan fill="#53635B">/</tspan><tspan fill="#889990">52222AAAAAXXXXAAXX</tspan>   <tspan fill="#DCE5DF">I</tspan></text>
+    <text class="ascii" x="28" y="289.2" xml:space="preserve"><tspan fill="#DCE5DF">,</tspan>     <tspan fill="#889990">22A5222A22AAAAAA222AA22A2A</tspan><tspan fill="#53635B">5</tspan><tspan fill="#101A14">S#S</tspan><tspan fill="#2C3933">|</tspan><tspan fill="#889990">2225AAAAAXAAAAAAA</tspan>   <tspan fill="#DCE5DF">,</tspan>  </text>
+    <text class="ascii" x="28" y="299.0" xml:space="preserve">    <tspan fill="#DCE5DF">.</tspan>   <tspan fill="#889990">52</tspan><tspan fill="#53635B">\</tspan><tspan fill="#889990">22A222AAAAA222AAA2A25</tspan><tspan fill="#2C3933">G</tspan><tspan fill="#101A14">###</tspan><tspan fill="#2C3933">|</tspan><tspan fill="#889990">552AAAAAAAAAXAA</tspan>        </text>
+    <text class="ascii" x="28" y="308.8" xml:space="preserve">      <tspan fill="#DCE5DF">;</tspan>    <tspan fill="#889990">25AA5AAAXXA2222AAA2A</tspan><tspan fill="#2C3933">|</tspan><tspan fill="#101A14">SS##</tspan><tspan fill="#2C3933">G</tspan><tspan fill="#53635B">|</tspan><tspan fill="#889990">2AAAAAAAAAX</tspan>  <tspan fill="#DCE5DF">;</tspan>        </text>
+    <text class="ascii" x="28" y="318.6" xml:space="preserve">              <tspan fill="#889990">22AAXXAAA2A2AAAA</tspan><tspan fill="#53635B">|</tspan><tspan fill="#101A14">#SS###S</tspan><tspan fill="#889990">2AAAAAA</tspan>     <tspan fill="#DCE5DF">;</tspan>         </text>
+    <text class="ascii" x="28" y="328.4" xml:space="preserve">               <tspan fill="#DCE5DF">.</tspan>  <tspan fill="#DCE5DF">.</tspan> <tspan fill="#889990">AXA2AA2AA2</tspan><tspan fill="#2C3933">|</tspan><tspan fill="#101A14">#######</tspan><tspan fill="#53635B">h</tspan><tspan fill="#889990">A</tspan>   <tspan fill="#DCE5DF">I</tspan>                </text>
+    <text class="ascii" x="28" y="338.2" xml:space="preserve">                                                            </text>
+  </g>
+  <g>
+    <rect x="85" y="356" width="22" height="14" rx="3" fill="#101A14" stroke="#C5CFC8" stroke-width="1" />
+    <rect x="113" y="356" width="22" height="14" rx="3" fill="#2C3933" />
+    <rect x="141" y="356" width="22" height="14" rx="3" fill="#53635B" />
+    <rect x="169" y="356" width="22" height="14" rx="3" fill="#105739" />
+    <rect x="197" y="356" width="22" height="14" rx="3" fill="#226848" />
+    <rect x="225" y="356" width="22" height="14" rx="3" fill="#78BE96" />
+    <rect x="253" y="356" width="22" height="14" rx="3" fill="#889990" />
+    <rect x="281" y="356" width="22" height="14" rx="3" fill="#DCE4DF" stroke="#C5CFC8" stroke-width="1" />
+  </g>
+
+  <!-- Hairline Divider -->
+  <line x1="404" y1="24" x2="404" y2="366" stroke="#C5CFC8" stroke-width="1" />
+
+  <!-- Right 56%: Editorial Specimen -->
+  <g>
+    <text class="display" x="434" y="72" font-size="36" font-weight="700" fill="#101A14" letter-spacing="-0.6">SAJAL POREY</text>
+    <text class="sans" x="434" y="102" font-size="14.5" font-weight="500" fill="#2F3A33">Machine Learning, Hybrid RAG &amp; Systems Engineer</text>
+
+    <!-- Hairline Emerald Divider -->
+    <line x1="434" y1="122" x2="892" y2="122" stroke="#C5CFC8" stroke-width="1" />
+    <rect x="434" y="121" width="76" height="2.5" rx="1.25" fill="#226848" />
+
+    <text class="mono" x="434" y="160" font-size="13" font-weight="700" fill="#105739">focus</text>
+    <text class="mono" x="536" y="160" font-size="13" font-weight="500" fill="#2F3A33">Applied ML / Hybrid RAG / Systems</text>
+
+    <text class="mono" x="434" y="191" font-size="13" font-weight="700" fill="#105739">systems</text>
+    <text class="mono" x="536" y="191" font-size="13" font-weight="500" fill="#2F3A33">C11 POSIX Daemons / C++17 REST / FastAPI</text>
+
+    <text class="mono" x="434" y="222" font-size="13" font-weight="700" fill="#105739">ai / rag</text>
+    <text class="mono" x="536" y="222" font-size="13" font-weight="500" fill="#2F3A33">Qdrant + BM25 RRF / PyTorch / Ollama</text>
+
+    <text class="mono" x="434" y="253" font-size="13" font-weight="700" fill="#105739">signal</text>
+    <text class="mono" x="536" y="253" font-size="13" font-weight="600" fill="#101A14">28 repos / 1,158 contribs / 871 commits</text>
+
+    <text class="mono" x="434" y="284" font-size="13" font-weight="700" fill="#105739">streak</text>
+    <text class="mono" x="536" y="284" font-size="13" font-weight="500" fill="#2F3A33">2d current / 38d longest (11 stars)</text>
+
+    <text class="mono" x="434" y="315" font-size="13" font-weight="700" fill="#105739">location</text>
+    <text class="mono" x="536" y="315" font-size="13" font-weight="500" fill="#2F3A33">Kolkata, India</text>
+
+    <text class="mono" x="434" y="356" font-size="12.5" font-weight="500" fill="#545F59">
+      <tspan fill="#105739">$</tspan>&#160;shipping reliable systems for real bottlenecks
+    </text>
+  </g>
+</svg>

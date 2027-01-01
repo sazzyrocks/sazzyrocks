@@ -8,6 +8,32 @@
   <style>
     .sans { font-family: "Onest", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
     .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes mqPulse {
+      0%, 10% { opacity: 0.48; }
+      24%, 56% { opacity: 0.88; }
+      70%, 100% { opacity: 0.48; }
+    }
+    @keyframes curRagMove {
+      0%, 8% { transform: translate(58px, 180px); opacity: 0.96; }
+      24% { transform: translate(118px, 68px); opacity: 1; }
+      42% { transform: translate(278px, 128px); opacity: 1; }
+      58%, 100% { transform: translate(58px, 180px); opacity: 0.96; }
+    }
+    @keyframes curQuantMove {
+      0%, 18% { transform: translate(528px, 180px); opacity: 0.96; }
+      34% { transform: translate(588px, 68px); opacity: 1; }
+      52% { transform: translate(748px, 128px); opacity: 1; }
+      68%, 100% { transform: translate(528px, 180px); opacity: 0.96; }
+    }
+    .mq-rag, .mq-quant { animation: mqPulse 9.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .cur-rag { animation: curRagMove 9.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .cur-quant { animation: curQuantMove 9.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .mq-rag, .mq-quant, .cur-rag, .cur-quant {
+        animation: none !important;
+        opacity: 0 !important;
+      }
+    }
   </style>
 
   <!-- Left Panel: Documind-RAG (x=0..450) -->
@@ -98,5 +124,35 @@
     <rect x="158" y="178" width="274" height="42" rx="6" fill="#152B21" stroke="#3A8561" stroke-width="1" />
     <text class="mono" x="295.0" y="196" font-size="11.5" font-weight="700" fill="#78BE96" text-anchor="middle">Risk &amp; Forecasting</text>
     <text class="mono" x="295.0" y="211" font-size="10" font-weight="500" fill="#8B9790" text-anchor="middle">Portfolio Signals &amp; Caching</text>
+  </g>
+
+  <!-- Multi-Agent Selection Marquees & Animated Cursors -->
+  <g class="mq-rag" aria-hidden="true">
+    <rect x="18" y="46" width="414" height="176" rx="3" fill="none" stroke="#4B7AA8" stroke-width="1.1" stroke-dasharray="4 3" />
+    <rect x="15.8" y="43.8" width="4.5" height="4.5" fill="#141D18" stroke="#4B7AA8" stroke-width="1.1" />
+    <rect x="429.8" y="43.8" width="4.5" height="4.5" fill="#141D18" stroke="#4B7AA8" stroke-width="1.1" />
+    <rect x="15.8" y="219.8" width="4.5" height="4.5" fill="#141D18" stroke="#4B7AA8" stroke-width="1.1" />
+    <rect x="429.8" y="219.8" width="4.5" height="4.5" fill="#141D18" stroke="#4B7AA8" stroke-width="1.1" />
+    <rect x="24" y="213" width="66" height="15" rx="4" fill="#141D18" stroke="#4B7AA8" stroke-width="1" />
+    <text class="mono" x="57.0" y="223.6" font-size="9" font-weight="600" fill="#4B7AA8" text-anchor="middle">414 x 176</text>
+  </g>
+  <g class="mq-quant" aria-hidden="true">
+    <rect x="488" y="46" width="414" height="176" rx="3" fill="none" stroke="#3B8B8E" stroke-width="1.1" stroke-dasharray="4 3" />
+    <rect x="485.8" y="43.8" width="4.5" height="4.5" fill="#141D18" stroke="#3B8B8E" stroke-width="1.1" />
+    <rect x="899.8" y="43.8" width="4.5" height="4.5" fill="#141D18" stroke="#3B8B8E" stroke-width="1.1" />
+    <rect x="485.8" y="219.8" width="4.5" height="4.5" fill="#141D18" stroke="#3B8B8E" stroke-width="1.1" />
+    <rect x="899.8" y="219.8" width="4.5" height="4.5" fill="#141D18" stroke="#3B8B8E" stroke-width="1.1" />
+    <rect x="494" y="213" width="66" height="15" rx="4" fill="#141D18" stroke="#3B8B8E" stroke-width="1" />
+    <text class="mono" x="527.0" y="223.6" font-size="9" font-weight="600" fill="#3B8B8E" text-anchor="middle">414 x 176</text>
+  </g>
+  <g class="cur-rag" aria-hidden="true">
+    <path d="M 0 0 L 0 14.5 L 3.8 11.1 L 6.6 16.5 L 8.7 15.4 L 5.9 10.0 L 10.8 10.0 Z" fill="#4B7AA8" stroke="#0D1511" stroke-width="1.2" stroke-linejoin="round" />
+    <rect x="11" y="11" width="54" height="18" rx="9" fill="#4B7AA8" stroke="#0D1511" stroke-width="1" />
+    <text class="mono" x="38.0" y="23.2" font-size="10" font-weight="600" fill="#F3F8F5" text-anchor="middle">rag-eng</text>
+  </g>
+  <g class="cur-quant" aria-hidden="true">
+    <path d="M 0 0 L 0 14.5 L 3.8 11.1 L 6.6 16.5 L 8.7 15.4 L 5.9 10.0 L 10.8 10.0 Z" fill="#3B8B8E" stroke="#0D1511" stroke-width="1.2" stroke-linejoin="round" />
+    <rect x="11" y="11" width="58" height="18" rx="9" fill="#3B8B8E" stroke="#0D1511" stroke-width="1" />
+    <text class="mono" x="40.0" y="23.2" font-size="10" font-weight="600" fill="#F3F8F5" text-anchor="middle">quant-ml</text>
   </g>
 </svg>

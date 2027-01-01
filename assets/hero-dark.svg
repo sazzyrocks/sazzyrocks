@@ -22,6 +22,44 @@
       font-size: 9.0px;
       font-weight: 600;
     }
+    @keyframes mqLeftPulse {
+      0%, 10% { opacity: 0.48; }
+      22%, 44% { opacity: 0.88; }
+      60%, 100% { opacity: 0.48; }
+    }
+    @keyframes mqRightPulse {
+      0%, 26% { opacity: 0.48; }
+      38%, 62% { opacity: 0.88; }
+      76%, 100% { opacity: 0.48; }
+    }
+    @keyframes curDesignerMove {
+      0%, 8% { transform: translate(316px, 316px); opacity: 0.96; }
+      22% { transform: translate(42px, 58px); opacity: 1; }
+      38% { transform: translate(318px, 196px); opacity: 1; }
+      52%, 100% { transform: translate(316px, 316px); opacity: 0.96; }
+    }
+    @keyframes curSystemsMove {
+      0%, 20% { transform: translate(832px, 286px); opacity: 0.96; }
+      34% { transform: translate(446px, 64px); opacity: 1; }
+      50% { transform: translate(740px, 198px); opacity: 1; }
+      64%, 100% { transform: translate(832px, 286px); opacity: 0.96; }
+    }
+    @keyframes curVerifierMove {
+      0%, 42% { transform: translate(794px, 344px); opacity: 0.96; }
+      56% { transform: translate(560px, 336px); opacity: 1; }
+      70%, 100% { transform: translate(794px, 344px); opacity: 0.96; }
+    }
+    .mq-left { animation: mqLeftPulse 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .mq-right { animation: mqRightPulse 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .cur-designer { animation: curDesignerMove 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .cur-systems { animation: curSystemsMove 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .cur-verifier { animation: curVerifierMove 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .mq-left, .mq-right, .cur-designer, .cur-systems, .cur-verifier {
+        animation: none !important;
+        opacity: 0 !important;
+      }
+    }
   </style>
 
   <!-- Borderless Paper Canvas -->
@@ -105,5 +143,40 @@
     <text class="mono" x="434" y="356" font-size="12.5" font-weight="500" fill="#8B9790">
       <tspan fill="#78BE96">$</tspan>&#160;shipping reliable systems for real bottlenecks
     </text>
+  </g>
+
+  <!-- Multi-Agent Selection Marquees & Animated Cursors -->
+  <g class="mq-left" aria-hidden="true">
+    <rect x="16" y="40" width="356" height="312" rx="3" fill="none" stroke="#3D8B6E" stroke-width="1.1" stroke-dasharray="4 3" />
+    <rect x="13.8" y="37.8" width="4.5" height="4.5" fill="#0D1511" stroke="#3D8B6E" stroke-width="1.1" />
+    <rect x="369.8" y="37.8" width="4.5" height="4.5" fill="#0D1511" stroke="#3D8B6E" stroke-width="1.1" />
+    <rect x="13.8" y="349.8" width="4.5" height="4.5" fill="#0D1511" stroke="#3D8B6E" stroke-width="1.1" />
+    <rect x="369.8" y="349.8" width="4.5" height="4.5" fill="#0D1511" stroke="#3D8B6E" stroke-width="1.1" />
+    <rect x="298" y="344" width="66" height="15" rx="4" fill="#0D1511" stroke="#3D8B6E" stroke-width="1" />
+    <text class="mono" x="331.0" y="354.6" font-size="9" font-weight="600" fill="#3D8B6E" text-anchor="middle">356 x 312</text>
+  </g>
+  <g class="mq-right" aria-hidden="true">
+    <rect x="426" y="48" width="420" height="274" rx="3" fill="none" stroke="#3B8B8E" stroke-width="1.1" stroke-dasharray="4 3" />
+    <rect x="423.8" y="45.8" width="4.5" height="4.5" fill="#0D1511" stroke="#3B8B8E" stroke-width="1.1" />
+    <rect x="843.8" y="45.8" width="4.5" height="4.5" fill="#0D1511" stroke="#3B8B8E" stroke-width="1.1" />
+    <rect x="423.8" y="319.8" width="4.5" height="4.5" fill="#0D1511" stroke="#3B8B8E" stroke-width="1.1" />
+    <rect x="843.8" y="319.8" width="4.5" height="4.5" fill="#0D1511" stroke="#3B8B8E" stroke-width="1.1" />
+    <rect x="772" y="314" width="66" height="15" rx="4" fill="#0D1511" stroke="#3B8B8E" stroke-width="1" />
+    <text class="mono" x="805.0" y="324.6" font-size="9" font-weight="600" fill="#3B8B8E" text-anchor="middle">420 x 274</text>
+  </g>
+  <g class="cur-designer" aria-hidden="true">
+    <path d="M 0 0 L 0 14.5 L 3.8 11.1 L 6.6 16.5 L 8.7 15.4 L 5.9 10.0 L 10.8 10.0 Z" fill="#3D8B6E" stroke="#0D1511" stroke-width="1.2" stroke-linejoin="round" />
+    <rect x="11" y="11" width="58" height="18" rx="9" fill="#3D8B6E" stroke="#0D1511" stroke-width="1" />
+    <text class="mono" x="40.0" y="23.2" font-size="10" font-weight="600" fill="#F3F8F5" text-anchor="middle">designer</text>
+  </g>
+  <g class="cur-systems" aria-hidden="true">
+    <path d="M 0 0 L 0 14.5 L 3.8 11.1 L 6.6 16.5 L 8.7 15.4 L 5.9 10.0 L 10.8 10.0 Z" fill="#3B8B8E" stroke="#0D1511" stroke-width="1.2" stroke-linejoin="round" />
+    <rect x="11" y="11" width="54" height="18" rx="9" fill="#3B8B8E" stroke="#0D1511" stroke-width="1" />
+    <text class="mono" x="38.0" y="23.2" font-size="10" font-weight="600" fill="#F3F8F5" text-anchor="middle">systems</text>
+  </g>
+  <g class="cur-verifier" aria-hidden="true">
+    <path d="M 0 0 L 0 14.5 L 3.8 11.1 L 6.6 16.5 L 8.7 15.4 L 5.9 10.0 L 10.8 10.0 Z" fill="#8F8245" stroke="#0D1511" stroke-width="1.2" stroke-linejoin="round" />
+    <rect x="11" y="11" width="56" height="18" rx="9" fill="#8F8245" stroke="#0D1511" stroke-width="1" />
+    <text class="mono" x="39.0" y="23.2" font-size="10" font-weight="600" fill="#F3F8F5" text-anchor="middle">verifier</text>
   </g>
 </svg>
